@@ -48,6 +48,23 @@ services: #Containers
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-ventilateur.py"
     depends_on:
       - broker
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: iot_db
+      POSTGRES_USER: iot_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Definis POSTGRES_PASSWORD dans .env}
+  
+  adminer:
+    image: adminer
+    ports:  
+      - "127.0.0.1:8080:8080"
+    
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    
+   
 
 volumes:
   nodered_data:
+  postgres_data:

@@ -24,4 +24,4 @@ while True:
 
     # Convertit le dictionnaire en JSON et le publie sur Mosquitto.
     client.publish("maison/salon/mouvement/etat", json.dumps(message))
-    time.sleep(5)
+    time.sleep(random.choice([30, 60]))
