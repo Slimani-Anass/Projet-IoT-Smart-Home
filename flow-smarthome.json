@@ -1,0 +1,3621 @@
+[
+    {
+        "id": "69b38b45d5ad5a53",
+        "type": "tab",
+        "label": "Salon",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "6316e690b302f20e",
+        "type": "tab",
+        "label": "Chambre",
+        "disabled": false,
+        "info": "Copie des automatismes du salon pour maison/chambre/#. Les modes du dashboard sont communs aux deux pieces ; les mesures, retours et commandes sont propres a chaque piece."
+    },
+    {
+        "id": "43e10eca2c51ca32",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Présence et extinction au départ",
+        "style": {
+            "label": true,
+            "fill": "#e9e6fa",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "b40dafa875aacb41",
+            "f806dbbabfefdf7a",
+            "57e15dfd32f65cee"
+        ],
+        "x": 414,
+        "y": 69,
+        "w": 592,
+        "h": 147
+    },
+    {
+        "id": "e94d3df50efbb4ec",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Dashboard et consultation",
+        "style": {
+            "label": true,
+            "fill": "#d9eff4",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "0067c6a214ca772c",
+            "eceee9e00f42322e",
+            "17d29a58204e4582",
+            "5b030c86b2404dd5",
+            "d49cbb2cd128b313",
+            "54816572e3ca24d6",
+            "a8cee279b20c0312",
+            "84dae1892094d7f8",
+            "e75a0c8ec8bd5386",
+            "60a42aaebf59a880",
+            "3b10f5de35e84b38",
+            "cd0d5fc7a85e4be7",
+            "06c44a91e02d43e3",
+            "f4a1a9fc606d40c1",
+            "ceb21c74c9794704"
+        ],
+        "x": 1294,
+        "y": 39,
+        "w": 1292,
+        "h": 290
+    },
+    {
+        "id": "441f63681fe3a872",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Mouvement et éclairage",
+        "style": {
+            "label": true,
+            "fill": "#fbefd9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "c3ad5876e78dc5d7",
+            "25c71f34ae5c9eb4",
+            "e7bcd86dc11a3eed",
+            "5ed9fdc9ccc0dfad",
+            "c0218211fd2071dc",
+            "d563b953a1bfa9e5",
+            "ddc60ed2d2c782ad",
+            "46383ab295dd9d39",
+            "64b5f55640aac331",
+            "b44e3f411106551f",
+            "373923b7c2f58031",
+            "2b43da0871243681",
+            "9598d1d29765ba42",
+            "abbf6fdd56d03f6f"
+        ],
+        "x": 314,
+        "y": 354,
+        "w": 2272,
+        "h": 207
+    },
+    {
+        "id": "c7d8c722fb145c62",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Retours d’état",
+        "style": {
+            "label": true,
+            "fill": "#dff2ee",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "4aeea08a518730ca",
+            "37c488bd40af12d6",
+            "4051910b0890c4d1",
+            "ef7ed1f7baea9492"
+        ],
+        "x": 294,
+        "y": 929,
+        "w": 697,
+        "h": 142
+    },
+    {
+        "id": "a114fa61184233e8",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Température et ventilation",
+        "style": {
+            "label": true,
+            "fill": "#e4eef9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "346991271fc2cd1d",
+            "24b881a6d9ded1b3",
+            "fb9b30812a20d37f",
+            "fb683dede832d652",
+            "e2826aa4a6583760",
+            "634c2c82643da65c",
+            "f33b956c0ed92fac",
+            "67a3c6e954fb70cf",
+            "e8cb8e328803026d"
+        ],
+        "x": 304,
+        "y": 579,
+        "w": 2262,
+        "h": 142
+    },
+    {
+        "id": "845bfbfbed341ddb",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "Porte et alerte",
+        "style": {
+            "label": true,
+            "fill": "#f6e5e9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "390248ca0d116baa",
+            "bd040b279f6d440d",
+            "1cc126eee53ab80d",
+            "ed891e95815c2dcc",
+            "14d4f506a99387f5",
+            "cfd614010c8a5ddc",
+            "cc2e2785b23ffa22",
+            "14f6910fa3b901b6",
+            "0093199224c42696",
+            "80c45f7e1dcb4998",
+            "53b3827c7e04451c"
+        ],
+        "x": 324,
+        "y": 744,
+        "w": 1942,
+        "h": 172
+    },
+    {
+        "id": "b53dc3fd1bea6225",
+        "type": "group",
+        "z": "69b38b45d5ad5a53",
+        "name": "PostgreSQL · mesures, états, commandes et alertes",
+        "style": {
+            "label": true,
+            "fill": "#e6ebf3",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "ab34716a64cd6d13",
+            "3fee636a543a277b",
+            "95a1de8808cbf13b",
+            "15242fe68e69933a",
+            "9a47733eee5b3c3d",
+            "91fbe4efae8feeb9",
+            "8f0a1d072de4196e",
+            "3a13262e3d7c7e2b",
+            "61533ac15f3340d7",
+            "15dfa18ad3406b37",
+            "40ed24fead23ef26",
+            "93807a385851876b",
+            "4116a0bfb885852e",
+            "379e4aa90439e0fb"
+        ],
+        "x": 264,
+        "y": 1104,
+        "w": 1412,
+        "h": 392
+    },
+    {
+        "id": "2c9f8543261a88f6",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Présence et extinction au départ",
+        "style": {
+            "label": true,
+            "fill": "#e9e6fa",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "aab33d170aa93701",
+            "6c4ab0e428e9a8c0",
+            "1ecdb610466e063b",
+            "e4c852e1c9238773",
+            "4b58ddf77789852b"
+        ],
+        "x": 254,
+        "y": 54,
+        "w": 962,
+        "h": 212
+    },
+    {
+        "id": "9f9b325562f01795",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Dashboard et consultation",
+        "style": {
+            "label": true,
+            "fill": "#d9eff4",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "2853ecf4b485a86c",
+            "2347fd0a201b2363",
+            "bfec4006fe41796d",
+            "1242b27ba3391177",
+            "dd93c1b162066c41"
+        ],
+        "x": 1249,
+        "y": 44,
+        "w": 952,
+        "h": 209.5
+    },
+    {
+        "id": "2299ed9441c93d48",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Mouvement et éclairage",
+        "style": {
+            "label": true,
+            "fill": "#fbefd9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "2f555ae2b43b2024",
+            "afaf3ae74b914c3c",
+            "17f4960e9cf5f404",
+            "6e22d1c06c24f86b",
+            "d5a9b51b02837269",
+            "edd9e0c9758f5117",
+            "d3e44417759cd813",
+            "6e95a1677cb9f795",
+            "94afd67be874e627",
+            "465eb3b9b9f5d276",
+            "89d8e19c9d078789",
+            "fd65f28f61bd8f64",
+            "0156e8748d8500a2",
+            "786b2c4b2e9c29b4"
+        ],
+        "x": 304,
+        "y": 324,
+        "w": 2272,
+        "h": 207
+    },
+    {
+        "id": "c3031cd252f70418",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Retours d’état",
+        "style": {
+            "label": true,
+            "fill": "#dff2ee",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "d2b89d869b08614e",
+            "a0bf97357453e8f9",
+            "5c0a761afcc6cd2a",
+            "8a6592b4c6c9bdfa"
+        ],
+        "x": 294,
+        "y": 929,
+        "w": 697,
+        "h": 142
+    },
+    {
+        "id": "246a8afe22ce46f1",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Température et ventilation",
+        "style": {
+            "label": true,
+            "fill": "#e4eef9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "d66a1b02bee7d4fc",
+            "3606e72bf0baba2e",
+            "f04f0e3ca9c41c27",
+            "1611159a9f4c8a61",
+            "4db987c2fee4bb15",
+            "ca2eda5b272b770a",
+            "762fb5785fabe4d9",
+            "e149d6076eaa1f4b",
+            "36648dad5fb77794"
+        ],
+        "x": 304,
+        "y": 579,
+        "w": 2262,
+        "h": 142
+    },
+    {
+        "id": "90d1f2aa7802cf1a",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "Porte et alerte",
+        "style": {
+            "label": true,
+            "fill": "#f6e5e9",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "cf9853117598dd20",
+            "5582508d68bb3840",
+            "38ae5596fb883c34",
+            "c151805bf01e11c6",
+            "968ce74fa72a05f1",
+            "f73a1584477f4507",
+            "9bd3e5a48339980e",
+            "ded79e5133acedfb",
+            "156ac1fc7f05967f",
+            "a7728a2d82254cf0",
+            "c0ef8666188f4a49"
+        ],
+        "x": 324,
+        "y": 744,
+        "w": 1942,
+        "h": 172
+    },
+    {
+        "id": "d93a9d80c3da6e4c",
+        "type": "group",
+        "z": "6316e690b302f20e",
+        "name": "PostgreSQL · mesures, états, commandes et alertes",
+        "style": {
+            "label": true,
+            "fill": "#e6ebf3",
+            "color": "#263c51",
+            "stroke": "#9aaabb"
+        },
+        "nodes": [
+            "f6b99eec95864125",
+            "d0d08a8eef6f538b",
+            "429bbdeadcdc6335",
+            "247351a6f4314ead",
+            "f2440f6cb1cad148",
+            "82f3f87709e9e882",
+            "c4ce130cfed7891e",
+            "631e2bd1f67eecc7",
+            "3ec4c9ebc4446acc",
+            "7df2eaa3ece95d57",
+            "6f58bdce4fb4d3bd",
+            "b932c44525a62e52",
+            "d5b41fe8b19df915",
+            "5734f2fe69ffe4e8"
+        ],
+        "x": 264,
+        "y": 1104,
+        "w": 1412,
+        "h": 392
+    },
+    {
+        "id": "d7b4cd3ecc5ecb61",
+        "type": "postgreSQLConfig",
+        "name": "PostgreSQL Smart Home",
+        "host": "postgres",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "iot_db",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "cred",
+        "userEnv": "",
+        "passwordFieldType": "cred",
+        "passwordEnv": ""
+    },
+    {
+        "id": "ef151313d06b02fe",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "none",
+        "titleBarStyle": "hidden",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "24399e54df0343d5",
+        "type": "tls-config",
+        "name": "",
+        "certType": "files",
+        "cert": "",
+        "key": "",
+        "p12": "",
+        "p12name": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "ca.crt",
+        "servername": "",
+        "verifyservercert": true,
+        "alpnprotocol": "",
+        "certEnv": "",
+        "keyEnv": "",
+        "caEnv": ""
+    },
+    {
+        "id": "bad37041fc208b3a",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "0px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "772d336a842bbb45",
+        "type": "postgreSQLConfig",
+        "name": "",
+        "host": "127.0.0.1",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "postgres",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "cred",
+        "userEnv": "",
+        "passwordFieldType": "cred",
+        "passwordEnv": ""
+    },
+    {
+        "id": "38efb2e1b1a89d70",
+        "type": "postgreSQLConfig",
+        "name": "",
+        "host": "127.0.0.1",
+        "hostFieldType": "str",
+        "port": 5432,
+        "portFieldType": "num",
+        "database": "postgres",
+        "databaseFieldType": "str",
+        "ssl": "false",
+        "sslFieldType": "bool",
+        "applicationName": "",
+        "applicationNameType": "str",
+        "max": 10,
+        "maxFieldType": "num",
+        "idle": 1000,
+        "idleFieldType": "num",
+        "connectionTimeout": 10000,
+        "connectionTimeoutFieldType": "num",
+        "userFieldType": "cred",
+        "userEnv": "",
+        "passwordFieldType": "cred",
+        "passwordEnv": ""
+    },
+    {
+        "id": "850c460cee2025f9",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker",
+        "port": "8883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "0f10b3c5221f6942",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker",
+        "port": "8883",
+        "tls": "24399e54df0343d5",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "verifyservercert": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "83c7c964fabb4bf3",
+        "type": "ui-page",
+        "name": "Maison intelligente",
+        "ui": "ef151313d06b02fe",
+        "path": "/smarthome",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "bad37041fc208b3a",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "2da7c6eb0424eeab",
+        "type": "ui-group",
+        "name": "Group Name",
+        "page": "83c7c964fabb4bf3",
+        "width": "12",
+        "height": 1,
+        "order": -1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "aab767d5ec70294c",
+        "type": "mqtt in",
+        "z": "69b38b45d5ad5a53",
+        "name": "",
+        "topic": "maison/salon/#",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0f10b3c5221f6942",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 710,
+        "wires": [
+            [
+                "c3ad5876e78dc5d7",
+                "390248ca0d116baa",
+                "346991271fc2cd1d",
+                "4aeea08a518730ca",
+                "8f0a1d072de4196e"
+            ]
+        ]
+    },
+    {
+        "id": "b44e3f411106551f",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Mouvement ON/OFF",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2440,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "c3ad5876e78dc5d7",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "les msg de mvmt",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/salon/mouvement/etat",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 430,
+        "y": 520,
+        "wires": [
+            [
+                "25c71f34ae5c9eb4"
+            ]
+        ]
+    },
+    {
+        "id": "c0218211fd2071dc",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Mouvement détecté",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "ON",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "OFF",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1355,
+        "y": 520,
+        "wires": [
+            [
+                "d563b953a1bfa9e5",
+                "ddc60ed2d2c782ad",
+                "2b43da0871243681"
+            ],
+            [
+                "d563b953a1bfa9e5"
+            ]
+        ]
+    },
+    {
+        "id": "64b5f55640aac331",
+        "type": "mqtt out",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Commande lampe",
+        "topic": "maison/salon/eclairage/commande",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0f10b3c5221f6942",
+        "x": 2440,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "390248ca0d116baa",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Filtrer Porte",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/salon/porte/etat",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 820,
+        "wires": [
+            [
+                "bd040b279f6d440d"
+            ]
+        ]
+    },
+    {
+        "id": "ed891e95815c2dcc",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Porte ouverte",
+        "property": "payload.valeur = \"ON\" and $not(retain = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1110,
+        "y": 820,
+        "wires": [
+            [
+                "14d4f506a99387f5",
+                "0093199224c42696"
+            ]
+        ]
+    },
+    {
+        "id": "14f6910fa3b901b6",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Alerte Porte.",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1600,
+        "y": 785,
+        "wires": []
+    },
+    {
+        "id": "bd040b279f6d440d",
+        "type": "json",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 820,
+        "wires": [
+            [
+                "1cc126eee53ab80d"
+            ]
+        ]
+    },
+    {
+        "id": "25c71f34ae5c9eb4",
+        "type": "json",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 650,
+        "y": 520,
+        "wires": [
+            [
+                "373923b7c2f58031",
+                "e7bcd86dc11a3eed"
+            ]
+        ]
+    },
+    {
+        "id": "5ed9fdc9ccc0dfad",
+        "type": "change",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Extraire ON/OFF",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.valeur",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1120,
+        "y": 520,
+        "wires": [
+            [
+                "c0218211fd2071dc"
+            ]
+        ]
+    },
+    {
+        "id": "373923b7c2f58031",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Mouvement",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 885,
+        "y": 445,
+        "wires": []
+    },
+    {
+        "id": "46383ab295dd9d39",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Commande JSON",
+        "func": "msg.payload = JSON.stringify({\n    id: \"lampe_salon\",\n    horodatage: new Date().toISOString(),\n    valeur: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2170,
+        "y": 520,
+        "wires": [
+            [
+                "b44e3f411106551f",
+                "64b5f55640aac331"
+            ]
+        ]
+    },
+    {
+        "id": "1cc126eee53ab80d",
+        "type": "rbe",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Changement Porte",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload.valeur",
+        "topi": "topic",
+        "x": 875,
+        "y": 820,
+        "wires": [
+            [
+                "ed891e95815c2dcc",
+                "80c45f7e1dcb4998"
+            ]
+        ]
+    },
+    {
+        "id": "b40dafa875aacb41",
+        "type": "change",
+        "z": "69b38b45d5ad5a53",
+        "g": "43e10eca2c51ca32",
+        "name": "ModeMaison",
+        "rules": [
+            {
+                "t": "set",
+                "p": "modeMaison",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 510,
+        "y": 140,
+        "wires": [
+            [
+                "f806dbbabfefdf7a",
+                "57e15dfd32f65cee",
+                "eceee9e00f42322e"
+            ]
+        ]
+    },
+    {
+        "id": "14d4f506a99387f5",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Maison absente",
+        "property": "modeMaison",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "absence",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1345,
+        "y": 820,
+        "wires": [
+            [
+                "14f6910fa3b901b6",
+                "cfd614010c8a5ddc"
+            ]
+        ]
+    },
+    {
+        "id": "0093199224c42696",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Ouverture détecté ",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1345,
+        "y": 875,
+        "wires": []
+    },
+    {
+        "id": "346991271fc2cd1d",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Filtrer température",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/salon/temperature/mesure",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 680,
+        "wires": [
+            [
+                "24b881a6d9ded1b3"
+            ]
+        ]
+    },
+    {
+        "id": "24b881a6d9ded1b3",
+        "type": "json",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "json",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 680,
+        "wires": [
+            [
+                "e8cb8e328803026d",
+                "fb9b30812a20d37f",
+                "95a1de8808cbf13b"
+            ]
+        ]
+    },
+    {
+        "id": "e8cb8e328803026d",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Température salon",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 875,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "fb9b30812a20d37f",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Decider ventilation",
+        "func": "if (flow.get(\"modeMaison\") === \"absence\") return null;\n// Lire la température du salon en °C\nconst temperature = msg.payload.valeur;\n\nif (typeof temperature !== \"number\") {\n    return null;\n}\n\nif (temperature >= 27) {\n    msg.payload = \"ON\";\n} else if (temperature <= 24) {\n    msg.payload = \"OFF\";\n} else {\n    // Entre les deux seuils, le ventilateur garde son état\n    return null;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 680,
+        "wires": [
+            [
+                "fb683dede832d652"
+            ]
+        ]
+    },
+    {
+        "id": "fb683dede832d652",
+        "type": "rbe",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Bloquer Commande",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1110,
+        "y": 680,
+        "wires": [
+            [
+                "e2826aa4a6583760"
+            ]
+        ]
+    },
+    {
+        "id": "634c2c82643da65c",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Commande JSON",
+        "func": "// Préparer la commande que ventilateur.py va recevoir\nmsg.payload = JSON.stringify({\n    id: \"ventilateur_salon\",\n    horodatage: new Date().toISOString(),\n    valeur: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 680,
+        "wires": [
+            [
+                "67a3c6e954fb70cf",
+                "f33b956c0ed92fac"
+            ]
+        ]
+    },
+    {
+        "id": "f33b956c0ed92fac",
+        "type": "mqtt out",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Commander ventilateur ",
+        "topic": "maison/salon/ventilateur/commande",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0f10b3c5221f6942",
+        "x": 2430,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "67a3c6e954fb70cf",
+        "type": "debug",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Ventilation ON/OFF",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2430,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "15242fe68e69933a",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Enregistrer température",
+        "query": "INSERT INTO mesures_temperature (id_capteur, horodatage, valeur, unite)\nVALUES ($1, $2, $3, $4)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1205,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "95a1de8808cbf13b",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "préparer mesure SQL",
+        "func": "const mesure = msg.payload;\nmsg.params = [mesure.id, mesure.horodatage, mesure.valeur, mesure.unite];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1205,
+        "wires": [
+            [
+                "15242fe68e69933a"
+            ]
+        ]
+    },
+    {
+        "id": "ab34716a64cd6d13",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Préparer mvm SQL",
+        "func": "const mouvement = msg.payload;\nmsg.params = [mouvement.id, mouvement.horodatage, mouvement.valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1145,
+        "wires": [
+            [
+                "3fee636a543a277b"
+            ]
+        ]
+    },
+    {
+        "id": "e7bcd86dc11a3eed",
+        "type": "rbe",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Changement mouvement",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload.valeur",
+        "topi": "topic",
+        "x": 885,
+        "y": 520,
+        "wires": [
+            [
+                "ab34716a64cd6d13",
+                "5ed9fdc9ccc0dfad"
+            ]
+        ]
+    },
+    {
+        "id": "3fee636a543a277b",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Enregistrer mouvement",
+        "query": "INSERT INTO evenements_mouvement (id_capteur, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1145,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9a47733eee5b3c3d",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Préparer état equipement",
+        "func": "const equipement = msg.payload;\nmsg.params = [equipement.id, equipement.valeur, equipement.horodatage];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1265,
+        "wires": [
+            [
+                "91fbe4efae8feeb9"
+            ]
+        ]
+    },
+    {
+        "id": "37c488bd40af12d6",
+        "type": "json",
+        "z": "69b38b45d5ad5a53",
+        "g": "c7d8c722fb145c62",
+        "name": "JSON etat equipement",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 1000,
+        "wires": [
+            [
+                "9a47733eee5b3c3d",
+                "eceee9e00f42322e",
+                "4051910b0890c4d1",
+                "ef7ed1f7baea9492"
+            ]
+        ]
+    },
+    {
+        "id": "91fbe4efae8feeb9",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "enregistrer etat equipement",
+        "query": "INSERT INTO equipements (id_equipement, piece, \"etat/mesure\", horodatage_etat, unite)\nVALUES ($1, 'salon', $2, $3, CASE WHEN $1 = 'temperature_salon' THEN '°C' ELSE NULL END)\nON CONFLICT (id_equipement) DO UPDATE\nSET \"etat/mesure\" = EXCLUDED.\"etat/mesure\", horodatage_etat = EXCLUDED.horodatage_etat\nWHERE equipements.horodatage_etat IS NULL\n   OR equipements.horodatage_etat < EXCLUDED.horodatage_etat;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1265,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4aeea08a518730ca",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "c7d8c722fb145c62",
+        "name": "Filtrer etat equipement",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "regex",
+                "v": "^maison/salon/((eclairage|ventilateur|porte|mouvement)/etat|temperature/mesure)$",
+                "vt": "str",
+                "case": false
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 1000,
+        "wires": [
+            [
+                "37c488bd40af12d6"
+            ]
+        ]
+    },
+    {
+        "id": "8f0a1d072de4196e",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "filtrer commandes actionneurs ",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "regex",
+                "v": "^maison/salon/(eclairage|ventilateur)/commande$",
+                "vt": "str",
+                "case": false
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 1325,
+        "wires": [
+            [
+                "3a13262e3d7c7e2b"
+            ]
+        ]
+    },
+    {
+        "id": "3a13262e3d7c7e2b",
+        "type": "json",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "JSON etat commande actionneurs",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 740,
+        "y": 1320,
+        "wires": [
+            [
+                "61533ac15f3340d7"
+            ]
+        ]
+    },
+    {
+        "id": "61533ac15f3340d7",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "preparer commande actionneur",
+        "func": "const commande = msg.payload;\n\nif (!commande || !commande.id) {\n    node.error(\"Commande sans identifiant id\", msg);\n    return null;\n}\n\nmsg.params = [commande.id, commande.horodatage, commande.valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1325,
+        "wires": [
+            [
+                "15dfa18ad3406b37"
+            ]
+        ]
+    },
+    {
+        "id": "15dfa18ad3406b37",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "enregistrer commande actionneur",
+        "query": "WITH equipement AS (\n    INSERT INTO equipements (id_equipement, piece)\n    VALUES ($1, 'salon')\n    ON CONFLICT (id_equipement) DO NOTHING\n)\nINSERT INTO commandes_actionneurs (id_equipement, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_equipement, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1325,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d563b953a1bfa9e5",
+        "type": "trigger",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Extinction lampe après 30 s",
+        "op1": "",
+        "op2": "OFF",
+        "op1type": "nul",
+        "op2type": "str",
+        "duration": "30",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "ON",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 1610,
+        "y": 450,
+        "wires": [
+            [
+                "ddc60ed2d2c782ad"
+            ]
+        ]
+    },
+    {
+        "id": "cc2e2785b23ffa22",
+        "type": "ui-notification",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "ui": "ef151313d06b02fe",
+        "position": "top right",
+        "colorDefault": false,
+        "color": "#b54708",
+        "displayTime": "8",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Fermer",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "showInput": false,
+        "inputType": "text",
+        "inputLabel": "",
+        "raw": false,
+        "className": "",
+        "name": "Notif alerte porte",
+        "x": 2160,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cfd614010c8a5ddc",
+        "type": "change",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Message alerte Porte!",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alerte ! La porte du salon vient de s’ouvrir en mode absence.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1880,
+        "y": 820,
+        "wires": [
+            [
+                "cc2e2785b23ffa22",
+                "4116a0bfb885852e"
+            ]
+        ]
+    },
+    {
+        "id": "ddc60ed2d2c782ad",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Autoriser Commande lampe ",
+        "property": "$not($flowContext(\"modeMaison\") = \"absence\") and ($not($flowContext(\"modePilotage\") = \"manuel\") or commandeManuelle = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1890,
+        "y": 520,
+        "wires": [
+            [
+                "46383ab295dd9d39"
+            ]
+        ]
+    },
+    {
+        "id": "e2826aa4a6583760",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "a114fa61184233e8",
+        "name": "Autoriser Commande Ventilateur",
+        "property": "$not($flowContext(\"modeMaison\") = \"absence\") and ($not($flowContext(\"modePilotage\") = \"manuel\") or commandeManuelle = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1600,
+        "y": 680,
+        "wires": [
+            [
+                "634c2c82643da65c"
+            ]
+        ]
+    },
+    {
+        "id": "2b43da0871243681",
+        "type": "switch",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Alerte Mouvement en absence",
+        "property": "modeMaison",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "absence",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1610,
+        "y": 395,
+        "wires": [
+            [
+                "9598d1d29765ba42"
+            ]
+        ]
+    },
+    {
+        "id": "abbf6fdd56d03f6f",
+        "type": "ui-notification",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "ui": "ef151313d06b02fe",
+        "position": "top right",
+        "colorDefault": false,
+        "color": "#b54708",
+        "displayTime": "8",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Fermer",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "showInput": false,
+        "inputType": "text",
+        "inputLabel": "",
+        "raw": false,
+        "className": "",
+        "name": "Notif alerte mouvement",
+        "x": 2170,
+        "y": 395,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9598d1d29765ba42",
+        "type": "change",
+        "z": "69b38b45d5ad5a53",
+        "g": "441f63681fe3a872",
+        "name": "Message alerte Mouvement!",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alerte ! Un mouvement a été détecté dans le salon en mode absence.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1890,
+        "y": 395,
+        "wires": [
+            [
+                "abbf6fdd56d03f6f",
+                "4116a0bfb885852e"
+            ]
+        ]
+    },
+    {
+        "id": "f806dbbabfefdf7a",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "43e10eca2c51ca32",
+        "name": "eteindre lampe au depart(mode absence)",
+        "func": "const modePrecedent = context.get(\"modePrecedent\");\nconst nouveauMode = msg.payload;\ncontext.set(\"modePrecedent\", nouveauMode);\n\nif (nouveauMode !== \"absence\" || modePrecedent === \"absence\") {\n    return null;\n}\n\nif (flow.get(\"etatLampeSalon\") !== \"ON\") {\n    return null;\n}\n\nmsg.payload = \"OFF\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 810,
+        "y": 110,
+        "wires": [
+            [
+                "46383ab295dd9d39"
+            ]
+        ]
+    },
+    {
+        "id": "0067c6a214ca772c",
+        "type": "ui-template",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "group": "2da7c6eb0424eeab",
+        "page": "",
+        "ui": "",
+        "name": "Dashboard maison",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n  <div class=\"maison-iot\">\n    <!-- Formes décoratives (purement visuelles) -->\n    <span class=\"mi-deco mi-deco-1\" aria-hidden=\"true\"></span>\n    <span class=\"mi-deco mi-deco-2\" aria-hidden=\"true\"></span>\n    <span class=\"mi-deco mi-deco-3\" aria-hidden=\"true\"></span>\n    <span class=\"mi-deco mi-deco-4\" aria-hidden=\"true\"></span>\n\n    <!-- ========== SIDEBAR ========== -->\n    <aside class=\"mi-lateral\">\n      <nav aria-label=\"Navigation\">\n        <button v-for=\"item in menu\" :key=\"item.valeur\" type=\"button\"\n          class=\"mi-lien\" :class=\"{ actif: page === item.valeur }\"\n          :aria-current=\"page === item.valeur ? 'page' : null\"\n          @click=\"aller(item.valeur)\">\n          <v-icon :icon=\"item.icone\" size=\"22\"></v-icon>\n          <span>{{ item.nom }}</span>\n        </button>\n      </nav>\n    </aside>\n\n    <!-- ========== COLONNE PRINCIPALE ========== -->\n    <div class=\"mi-principal\">\n\n      <header class=\"mi-barre\">\n        <h1><v-icon icon=\"mdi-home\" size=\"34\"></v-icon> Maison Intelligente</h1>\n\n        <span class=\"mi-mode\">Mode :</span>\n\n        <div class=\"mi-choix\" role=\"group\" aria-label=\"Occupation\">\n          <button v-for=\"item in occupations\" :key=\"item.valeur\"\n            :aria-pressed=\"etat.occupation === item.valeur\"\n            @click=\"envoyer('occupation', item.valeur)\">\n            <v-icon :icon=\"item.icone\" size=\"18\"></v-icon> {{ item.nom }}\n          </button>\n        </div>\n\n        <span class=\"mi-separateur\"></span>\n\n        <div class=\"mi-choix mi-choix-groupe\" role=\"group\" aria-label=\"Pilotage\">\n          <button v-for=\"item in pilotages\" :key=\"item.valeur\"\n            :aria-pressed=\"etat.pilotage === item.valeur\"\n            @click=\"envoyer('pilotage', item.valeur)\">\n            <v-icon :icon=\"item.icone\" size=\"18\"></v-icon> {{ item.nom }}\n          </button>\n        </div>\n      </header>\n\n      <!-- Page : Dashboard -->\n      <main class=\"mi-pieces\" v-show=\"page === 'dashboard'\">\n        <!-- Chambre à gauche, salon à droite -->\n        <section v-for=\"piece in pieces\" :key=\"piece.id\" class=\"mi-piece\" :aria-labelledby=\"'mi-titre-' + piece.id\">\n          <h2 :id=\"'mi-titre-' + piece.id\">\n            <v-icon :icon=\"piece.icone\" size=\"34\"></v-icon> {{ piece.nom }}\n          </h2>\n\n          <div class=\"mi-contenu\">\n            <!-- Température + jauge -->\n            <article class=\"mi-carte mi-temperature\">\n              <v-icon class=\"mi-icone\" icon=\"mdi-thermometer\" size=\"40\"></v-icon>\n              <div class=\"mi-corps\">\n                <h3>Température</h3>\n                <strong>{{ piece.temperature }}</strong>\n              </div>\n\n              <svg class=\"mi-jauge\" viewBox=\"0 0 140 84\" role=\"img\"\n                :aria-label=\"'Température ' + piece.temperature\">\n                <path d=\"M 15 65 A 55 55 0 0 1 125 65\" pathLength=\"100\"\n                  class=\"mi-jauge-fond\" />\n                <path d=\"M 15 65 A 55 55 0 0 1 125 65\" pathLength=\"100\"\n                  class=\"mi-jauge-valeur\" :stroke=\"piece.couleurJauge\"\n                  :stroke-dasharray=\"piece.pourcentage + ' 100'\" />\n                <circle :cx=\"piece.pointX\" :cy=\"piece.pointY\" r=\"2.5\" fill=\"#1b2f45\" />\n                <text x=\"70\" y=\"58\" text-anchor=\"middle\" class=\"mi-jauge-texte\">{{ piece.temperature }}</text>\n                <text x=\"12\" y=\"80\" text-anchor=\"middle\" class=\"mi-jauge-borne\">18 °C</text>\n                <text x=\"128\" y=\"80\" text-anchor=\"middle\" class=\"mi-jauge-borne\">32 °C</text>\n              </svg>\n            </article>\n\n            <div class=\"mi-cartes\">\n              <!-- Mouvement -->\n              <article class=\"mi-carte\">\n                <v-icon class=\"mi-icone\" icon=\"mdi-run-fast\" size=\"38\"></v-icon>\n                <div class=\"mi-corps\">\n                  <h3>Mouvement</h3>\n                  <span class=\"mi-etat\" :class=\"piece.etat.mouvement === 'ON' ? 'ok' : 'ko'\">\n                    {{ libelle(piece.etat.mouvement, 'Détecté', 'Aucun') }}\n                  </span>\n                </div>\n              </article>\n\n              <!-- Porte -->\n              <article class=\"mi-carte\">\n                <v-icon class=\"mi-icone\" icon=\"mdi-door\" size=\"38\"></v-icon>\n                <div class=\"mi-corps\">\n                  <h3>Porte</h3>\n                  <span class=\"mi-etat\" :class=\"piece.etat.porte === 'ON' ? 'ko' : 'ok'\">\n                    {{ libelle(piece.etat.porte, 'Ouverte', 'Fermée') }}\n                  </span>\n                </div>\n              </article>\n\n              <!-- Lampe -->\n              <article class=\"mi-carte\">\n                <v-icon class=\"mi-icone\" icon=\"mdi-lamp-outline\" size=\"38\"></v-icon>\n                <div class=\"mi-corps\">\n                  <h3>Lampe</h3>\n                  <button class=\"mi-interrupteur\" type=\"button\" role=\"switch\"\n                    :aria-label=\"'Lampe ' + piece.nom\" :aria-checked=\"piece.etat.lampe === 'ON'\"\n                    :disabled=\"!piece.manuel || !piece.etat.lampe\"\n                    @click=\"basculer(piece.id, 'lampe')\"></button>\n                </div>\n              </article>\n\n              <!-- Ventilateur -->\n              <article class=\"mi-carte\">\n                <v-icon class=\"mi-icone\" icon=\"mdi-fan\" size=\"38\"></v-icon>\n                <div class=\"mi-corps\">\n                  <h3>Ventilateur</h3>\n                  <div class=\"mi-commande\">\n                    <button class=\"mi-interrupteur\" type=\"button\" role=\"switch\"\n                      :aria-label=\"'Ventilateur ' + piece.nom\" :aria-checked=\"piece.etat.ventilateur === 'ON'\"\n                      :disabled=\"!piece.manuel || !piece.etat.ventilateur\"\n                      @click=\"basculer(piece.id, 'ventilateur')\"></button>\n                    <span class=\"mi-etat\" :class=\"piece.etat.ventilateur === 'ON' ? 'ok' : 'neutre'\">\n                      {{ libelle(piece.etat.ventilateur, 'ON', 'OFF') }}\n                    </span>\n                  </div>\n                </div>\n              </article>\n            </div>\n          </div>\n        </section>\n      </main>\n\n      <!-- Autres pages : espace réservé -->\n      <main v-if=\"page === 'equipements'\" class=\"mi-equipements\">\n        <div class=\"mi-equipements-entete\">\n          <h2>État actuel par équipement</h2>\n          <button type=\"button\" @click=\"lireEquipements\" :disabled=\"lectureEquipements\">\n            Actualiser\n          </button>\n        </div>\n        <p v-if=\"lectureEquipements\" role=\"status\">Lecture en cours…</p>\n        <p v-else-if=\"erreurEquipements\" role=\"status\">{{ erreurEquipements }}</p>\n        <p v-else-if=\"!equipements.length\">Aucun équipement enregistré.</p>\n        <div v-else class=\"mi-table-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Tableau des équipements\">\n          <table>\n            <thead>\n              <tr>\n                <th scope=\"col\">Équipement</th><th scope=\"col\">Type</th>\n                <th scope=\"col\">Statut</th><th scope=\"col\">État / mesure</th><th scope=\"col\">Emplacement</th>\n                <th scope=\"col\">Dernière action</th>\n              </tr>\n            </thead>\n            <tbody>\n              <tr v-for=\"ligne in equipements\" :key=\"ligne.id_equipement\">\n                <th scope=\"row\">{{ ligne.nom }}</th>\n                <td>{{ ligne.type }}</td>\n                <td>\n                  <span class=\"mi-badge-statut\" :class=\"disponibilitesEquipements[ligne.id_equipement]\">\n                    {{ libelleDisponibilite(ligne.id_equipement) }}\n                  </span>\n                </td>\n                <td>{{ etatOuMesureEquipement(ligne) }}</td>\n                <td>{{ ligne.emplacement }}</td>\n                <td>\n                  {{ ligne.derniere_commande == null ? 'Dernier état reçu' : 'Commande ' + ligne.derniere_commande }}\n                  <small>{{ formatHorodatage(ligne.horodatage_action) }}</small>\n                </td>\n              </tr>\n            </tbody>\n          </table>\n        </div>\n      </main>\n\n      <main v-if=\"page === 'historique'\" class=\"mi-equipements mi-historique\">\n        <div class=\"mi-equipements-entete\"><h2>Historique des données</h2></div>\n        <form class=\"mi-historique-filtres\" @submit.prevent=\"lireHistorique\">\n          <div class=\"mi-historique-champ\">\n            <label for=\"mi-historique-debut\">Début</label>\n            <input id=\"mi-historique-debut\" type=\"datetime-local\" v-model=\"debutHistorique\" required @input=\"modifierHistorique\">\n          </div>\n          <div class=\"mi-historique-champ\">\n            <label for=\"mi-historique-fin\">Fin</label>\n            <input id=\"mi-historique-fin\" type=\"datetime-local\" v-model=\"finHistorique\" required @input=\"modifierHistorique\">\n          </div>\n          <div class=\"mi-historique-champ\">\n            <label for=\"mi-historique-piece\">Pièce</label>\n            <select id=\"mi-historique-piece\" v-model=\"pieceHistorique\" @change=\"modifierHistorique\">\n              <option value=\"salon\">Salon</option>\n              <option value=\"chambre\">Chambre</option>\n            </select>\n          </div>\n          <button type=\"submit\" :disabled=\"lectureHistorique\">Afficher</button>\n        </form>\n        <p v-if=\"lectureHistorique\" role=\"status\">Lecture en cours…</p>\n        <p v-else-if=\"erreurHistorique\" role=\"status\">{{ erreurHistorique }}</p>\n        <template v-else-if=\"historique\">\n          <p v-if=\"!historique.temperature.mesures && !historique.mouvement.on_count && !historique.mouvement.off_count &&\n                    !historique.commande.lampe_on && !historique.commande.lampe_off &&\n                    !historique.commande.ventilateur_on && !historique.commande.ventilateur_off &&\n                    !historique.porte.ouvertes && !historique.porte.fermees\" role=\"status\">Aucune donnée pour cet intervalle.</p>\n          <div class=\"mi-historique-cartes\">\n            <section class=\"mi-historique-carte\" aria-label=\"Températures\">\n              <h3>Températures</h3>\n              <dl>\n                <dt>Température moyenne</dt><dd>{{ moyenneHistorique() }}</dd>\n                <dt>Mesures enregistrées</dt><dd>{{ historique.temperature.mesures }}</dd>\n              </dl>\n            </section>\n            <section class=\"mi-historique-carte\" aria-label=\"Mouvements\">\n              <h3>Mouvements</h3>\n              <dl>\n                <dt>Détections (ON)</dt><dd>{{ historique.mouvement.on_count }}</dd>\n                <dt>Fins de mouvement (OFF)</dt><dd>{{ historique.mouvement.off_count }}</dd>\n              </dl>\n            </section>\n            <section class=\"mi-historique-carte\" aria-label=\"Commandes des actionneurs\">\n              <h3>Commandes des actionneurs</h3>\n              <table>\n                <thead><tr><th scope=\"col\">Actionneur</th><th scope=\"col\">ON</th><th scope=\"col\">OFF</th></tr></thead>\n                <tbody>\n                  <tr><th scope=\"row\">Lampe</th><td>{{ historique.commande.lampe_on }}</td><td>{{ historique.commande.lampe_off }}</td></tr>\n                  <tr><th scope=\"row\">Ventilateur</th><td>{{ historique.commande.ventilateur_on }}</td><td>{{ historique.commande.ventilateur_off }}</td></tr>\n                </tbody>\n              </table>\n            </section>\n            <section class=\"mi-historique-carte\" aria-label=\"États de la porte\">\n              <h3>États de la porte</h3>\n              <dl>\n                <dt>Ouvertures (ON)</dt><dd>{{ historique.porte.ouvertes }}</dd>\n                <dt>Fermetures (OFF)</dt><dd>{{ historique.porte.fermees }}</dd>\n              </dl>\n            </section>\n          </div>\n        </template>\n      </main>\n\n      <main v-if=\"page === 'alertes'\" class=\"mi-equipements\">\n        <div class=\"mi-equipements-entete\">\n          <h2>Historique des alertes</h2>\n          <button type=\"button\" @click=\"lireAlertes\" :disabled=\"lectureAlertes\">Actualiser</button>\n        </div>\n        <form class=\"mi-historique-filtres\" @submit.prevent=\"lireAlertes\">\n\n  <div class=\"mi-historique-champ\">\n    <label>Afficher</label>\n    <select v-model=\"modeAlertes\">\n      <option value=\"recent\">10 dernières alertes</option>\n      <option value=\"jour\">Une date</option>\n      <option value=\"intervalle\">Intervalle de temps</option>\n    </select>\n  </div>\n\n  <div v-if=\"modeAlertes === 'jour'\"\n       class=\"mi-historique-champ\">\n    <label>Date</label>\n    <input type=\"date\" v-model=\"dateAlertes\" required>\n  </div>\n\n  <template v-if=\"modeAlertes === 'intervalle'\">\n    <div class=\"mi-historique-champ\">\n      <label>Début</label>\n      <input type=\"datetime-local\"\n             v-model=\"debutAlertes\" required>\n    </div>\n\n    <div class=\"mi-historique-champ\">\n      <label>Fin</label>\n      <input type=\"datetime-local\"\n             v-model=\"finAlertes\" required>\n    </div>\n  </template>\n\n  <button type=\"submit\" :disabled=\"lectureAlertes\">\n    Filtrer\n  </button>\n\n  <button type=\"button\"\n          @click=\"reinitialiserAlertes\">\n    Réinitialiser\n  </button>\n\n</form>\n        <p v-if=\"lectureAlertes\" role=\"status\">Lecture en cours…</p>\n        <p v-else-if=\"erreurAlertes\" role=\"status\">{{ erreurAlertes }}</p>\n        <p v-else-if=\"!alertes.length\">Aucune alerte enregistrée.</p>\n        <div v-else class=\"mi-table-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Historique des alertes\">\n          <table>\n            <thead>\n              <tr>\n                <th scope=\"col\">Date et heure</th>\n                <th scope=\"col\">Pièce</th>\n                <th scope=\"col\">Événement</th>\n                <th scope=\"col\">Message</th>\n              </tr>\n            </thead>\n            <tbody>\n              <tr v-for=\"alerte in alertes\" :key=\"alerte.id_alerte\">\n                <td>{{ formatHorodatage(alerte.horodatage) }}</td>\n                <td>{{ alerte.piece }}</td>\n                <td>{{ alerte.evenement }}</td>\n                <td>{{ alerte.message }}</td>\n              </tr>\n            </tbody>\n          </table>\n        </div>\n      </main>\n\n      <!-- Footer horizontal -->\n      <footer class=\"mi-footer\">\n        <span class=\"mi-footer-gauche\"><i class=\"mi-point\"></i> Système connecté</span>\n        <span class=\"mi-footer-droite\">Maison Intelligente · Supervision Node-RED</span>\n      </footer>\n\n    </div>\n  </div>\n</template>\n\n<script>\nexport default {\n  data() {\n    const aujourdhui = new Date()\n    const demain = new Date(aujourdhui)\n    demain.setDate(demain.getDate() + 1)\n    const jourLocal = date => [date.getFullYear(), date.getMonth() + 1, date.getDate()]\n      .map(nombre => String(nombre).padStart(2, '0')).join('-')\n    const dateLocale = jourLocal(aujourdhui)\n    const dateFinLocale = jourLocal(demain)\n    return {\n      etats: { salon: {}, chambre: {} },\n      page: 'dashboard',\n      equipements: [],\n      disponibilitesEquipements: {},\n      revisionDisponibilites: 0,\n      lectureEquipements: false,\n      erreurEquipements: '',\n      requeteEquipements: '',\n      delaiEquipements: null,\n      alertes: [],\n      modeAlertes: 'recent',\n      dateAlertes: dateLocale,\n      debutAlertes: dateLocale + 'T00:00',\n      finAlertes: dateFinLocale + 'T00:00',\n      lectureAlertes: false,\n      erreurAlertes: '',\n      requeteAlertes: '',\n      delaiAlertes: null,\n      debutHistorique: dateLocale + 'T00:00',\n      finHistorique: dateFinLocale + 'T00:00',\n      pieceHistorique: 'salon',\n      historique: null,\n      lectureHistorique: false,\n      erreurHistorique: '',\n      requeteHistorique: '',\n      delaiHistorique: null,\n      menu: [\n        { nom: 'Dashboard', valeur: 'dashboard', icone: 'mdi-view-dashboard-outline' },\n        { nom: 'Historique des données', valeur: 'historique', icone: 'mdi-history' },\n        { nom: 'Historique des alertes', valeur: 'alertes', icone: 'mdi-bell-alert-outline' },\n        { nom: 'État actuel par équipement', valeur: 'equipements', icone: 'mdi-chip' }\n      ],\n      occupations: [\n        { nom: 'Présence', valeur: 'presence', icone: 'mdi-account' },\n        { nom: 'Absence', valeur: 'absence', icone: 'mdi-home' }\n      ],\n      pilotages: [\n        { nom: 'Automatique', valeur: 'automatique', icone: 'mdi-cog' },\n        { nom: 'Manuel', valeur: 'manuel', icone: 'mdi-hand-pointing-up' }\n      ]\n    }\n  },\n  computed: {\n    etat() {\n      return this.etats.salon\n    },\n    pieces() {\n      return [\n        { id: 'chambre', nom: 'Chambre', icone: 'mdi-bed-king-outline' },\n        { id: 'salon', nom: 'Salon', icone: 'mdi-sofa-outline' }\n      ].map(piece => {\n        const etat = this.etats[piece.id]\n        const t = etat.temperature\n        const pourcentage = Number.isFinite(t) ? Math.min(100, Math.max(0, ((t - 18) / 14) * 100)) : 0\n        const angle = Math.PI * (1 - pourcentage / 100)\n        return {\n          ...piece, etat, pourcentage,\n          temperature: Number.isFinite(t) ? t.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' °C' : '—',\n          couleurJauge: !Number.isFinite(t) ? '#c9d1d9' : t <= 26 ? '#4cc860' : t <= 30 ? '#f28c1b' : '#e03b30',\n          pointX: 70 + 55 * Math.cos(angle), pointY: 65 - 55 * Math.sin(angle),\n          manuel: etat.occupation === 'presence' && etat.pilotage === 'manuel'\n        }\n      })\n    }\n  },\n  watch: {\n    msg: {\n      immediate: true,\n      handler(message) {\n        const piece = message?.topic?.match(/^dashboard\\/(salon|chambre)\\/etat$/)?.[1]\n        if (piece && message.payload && typeof message.payload === 'object') this.etats[piece] = message.payload\n        if (message?.topic === 'historique/resultat') {\n          if (!this.requeteHistorique || message.demande !== this.requeteHistorique) return\n          clearTimeout(this.delaiHistorique)\n          this.requeteHistorique = ''\n          this.lectureHistorique = false\n          const ligne = message.payload?.[0]\n          if (ligne?.temperature && ligne?.mouvement && ligne?.commande && ligne?.porte) {\n            this.historique = ligne\n          } else {\n            this.erreurHistorique = 'La lecture de l’historique a échoué.'\n          }\n          return\n        }\n        if (message?.topic === 'alertes/resultat') {\n          if (!this.requeteAlertes || message.demande !== this.requeteAlertes) return\n          clearTimeout(this.delaiAlertes)\n          this.requeteAlertes = ''\n          this.lectureAlertes = false\n          if (Array.isArray(message.payload)) {\n            this.alertes = message.payload\n          } else {\n            this.erreurAlertes = 'La lecture des alertes a échoué.'\n          }\n          return\n        }\n        if (message?.topic === 'equipements/disponibilites') {\n          this.appliquerDisponibilites(message.payload)\n          return\n        }\n        if (message?.topic !== 'equipements/resultat' || !this.requeteEquipements ||\n            message.demande !== this.requeteEquipements) return\n        clearTimeout(this.delaiEquipements)\n        this.requeteEquipements = ''\n        this.lectureEquipements = false\n        if (Array.isArray(message.payload)) {\n          this.appliquerDisponibilites(message.disponibilitesEquipements)\n          this.equipements = message.payload\n        } else {\n          this.erreurEquipements = 'La lecture des équipements a échoué.'\n        }\n      }\n    }\n  },\n  mounted() {\n    this.envoyer('sync')\n    this.envoyer('sync', null, 'chambre')\n  },\n  beforeUnmount() {\n    clearTimeout(this.delaiHistorique)\n    clearTimeout(this.delaiAlertes)\n    clearTimeout(this.delaiEquipements)\n  },\n  methods: {\n    aller(page) {\n      this.page = page\n      if (page === 'equipements') {\n        this.lireEquipements()\n      } else if (page === 'alertes') {\n        this.lireAlertes()\n      } else if (page === 'historique') {\n        this.lireHistorique()\n      } else {\n        this.send({ topic: 'dashboard/navigation', payload: page })\n      }\n    },\n    lireEquipements() {\n      if (this.lectureEquipements) return\n      this.lectureEquipements = true\n      this.erreurEquipements = ''\n      this.requeteEquipements = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)\n      this.delaiEquipements = setTimeout(() => {\n        this.requeteEquipements = ''\n        this.lectureEquipements = false\n        this.erreurEquipements = 'Aucune réponse de la base. Clique sur Actualiser pour réessayer.'\n      }, 12000)\n      this.send({ topic: 'dashboard/navigation', payload: 'equipements', demande: this.requeteEquipements })\n    },\n    lireAlertes() {\n      if (this.lectureAlertes) return\n\n      this.erreurAlertes = ''\n\n      let filtres = { mode: 'recent' }\n\n      if (this.modeAlertes !== 'recent') {\n        let debut, fin\n\n        if (this.modeAlertes === 'jour') {\n          debut = new Date(this.dateAlertes + 'T00:00')\n          fin = new Date(debut)\n          fin.setDate(fin.getDate() + 1)\n        } else {\n          debut = new Date(this.debutAlertes)\n          fin = new Date(this.finAlertes)\n        }\n\n        if (!(debut.getTime() < fin.getTime())) {\n          this.erreurAlertes =\n            'Veuillez sélectionner une période valide.'\n          return\n        }\n\n        filtres = {\n          mode: this.modeAlertes,\n          debut: debut.toISOString(),\n          fin: fin.toISOString()\n        }\n      }\n\n      this.lectureAlertes = true\n      this.requeteAlertes =\n        Date.now().toString(36) + '-' +\n        Math.random().toString(36).slice(2)\n\n      this.delaiAlertes = setTimeout(() => {\n        this.requeteAlertes = ''\n        this.lectureAlertes = false\n        this.erreurAlertes = 'Aucune réponse de la base.'\n      }, 12000)\n\n      this.send({\n        topic: 'dashboard/navigation',\n        payload: 'alertes',\n        demande: this.requeteAlertes,\n        filtres: filtres\n      })\n    },\n    reinitialiserAlertes() {\n      clearTimeout(this.delaiAlertes)\n\n      this.requeteAlertes = ''\n      this.lectureAlertes = false\n      this.modeAlertes = 'recent'\n\n      this.lireAlertes()\n    },\n    modifierHistorique() {\n      clearTimeout(this.delaiHistorique)\n      this.requeteHistorique = ''\n      this.lectureHistorique = false\n      this.erreurHistorique = ''\n      this.historique = null\n    },\n    lireHistorique() {\n      this.modifierHistorique()\n      const debut = new Date(this.debutHistorique)\n      const fin = new Date(this.finHistorique)\n      if (!(debut.getTime() < fin.getTime())) {\n        this.erreurHistorique = 'La fin doit être postérieure au début.'\n        return\n      }\n      this.lectureHistorique = true\n      this.requeteHistorique = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2)\n      this.delaiHistorique = setTimeout(() => {\n        this.requeteHistorique = ''\n        this.lectureHistorique = false\n        this.erreurHistorique = 'Aucune réponse de la base. Clique sur Afficher pour réessayer.'\n      }, 12000)\n      this.send({\n        topic: 'dashboard/navigation', payload: 'historique', demande: this.requeteHistorique,\n        filtres: {\n          piece: this.pieceHistorique,\n          debut: debut.toISOString(),\n          fin: fin.toISOString()\n        }\n      })\n    },\n    moyenneHistorique() {\n      const moyenne = this.historique.temperature.moyenne\n      return moyenne == null ? '—' : Number(moyenne).toLocaleString('fr-FR', { maximumFractionDigits: 2 }) + ' °C'\n    },\n    formatHorodatage(horodatage) {\n      if (!horodatage) return '—'\n      const date = new Date(horodatage)\n      return Number.isNaN(date.getTime()) ? '—' : date.toLocaleString('fr-FR')\n    },\n    appliquerDisponibilites(snapshot) {\n      if (!snapshot?.etats || !Number.isFinite(snapshot.revision) || snapshot.revision < this.revisionDisponibilites) return\n      this.disponibilitesEquipements = snapshot.etats\n      this.revisionDisponibilites = snapshot.revision\n    },\n    libelleDisponibilite(id) {\n      const statut = this.disponibilitesEquipements[id]\n      if (statut === 'online') return 'Online'\n      if (statut === 'offline') return 'Offline'\n      return '—'\n    },\n    etatOuMesureEquipement(ligne) {\n      if (ligne.etat == null || ligne.etat === '') return 'Non renseigné'\n      const id = ligne.id_equipement.toLowerCase()\n      if (id.startsWith('temperature_') && Number.isFinite(Number(ligne.etat))) {\n        return Number(ligne.etat).toLocaleString('fr-FR') + ' °C'\n      }\n      if (id.startsWith('porte_')) return this.libelle(ligne.etat, 'Ouverte', 'Fermée')\n      if (id.startsWith('mouvement_')) return this.libelle(ligne.etat, 'Détecté', 'Aucun')\n      return ligne.etat\n    },\n    envoyer(action, valeur, piece = 'salon') {\n      if (!['salon', 'chambre'].includes(piece)) return\n      this.send({ topic: 'dashboard/' + piece + '/' + action, payload: valeur ?? null })\n    },\n    basculer(piece, appareil) {\n      if (!['salon', 'chambre'].includes(piece) || !['lampe', 'ventilateur'].includes(appareil)) return\n      const etat = this.etats[piece]\n      if (etat.occupation !== 'presence' || etat.pilotage !== 'manuel' || !['ON', 'OFF'].includes(etat[appareil])) return\n      this.envoyer(appareil, etat[appareil] === 'ON' ? 'OFF' : 'ON', piece)\n    },\n    libelle(valeur, actif, inactif) {\n      if (valeur === 'ON') return actif\n      if (valeur === 'OFF') return inactif\n      return '—'\n    }\n  }\n}\n</script>\n\n<style>\n/* ---------- Conteneur : fond dégradé bleu très clair ---------- */\n.maison-iot {\n  position: relative;\n  display: flex;\n  flex-direction: row;\n  color: #10263d;\n  background:\n    linear-gradient(160deg, #f4f9ff 0%, #e6f1fc 55%, #d9eafa 100%);\n  border-radius: 22px;\n  overflow: hidden;\n  font-family: Inter, system-ui, 'Segoe UI', sans-serif;\n  box-shadow: none;\n}\n\n/* ---------- Colonne principale (à droite de la sidebar) ---------- */\n.mi-principal {\n  position: relative;\n  z-index: 1;\n  flex: 1;\n  min-width: 0;\n  display: flex;\n  flex-direction: column;\n}\n\n/* ---------- Sidebar ---------- */\n.mi-lateral {\n  position: relative;\n  z-index: 2;\n  flex: none;\n  width: 230px;\n  padding: 18px 12px;\n  background: linear-gradient(180deg, #0a4a78, #0b3a5f);\n  color: #fff;\n  box-shadow: 4px 0 14px #0b2a4a33;\n}\n.mi-lateral nav { display: flex; flex-direction: column; gap: 6px; }\n.mi-lien {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  width: 100%;\n  padding: 11px 14px;\n  text-align: left;\n  font-size: .92rem;\n  color: #cfe0f0;\n  background: transparent;\n  border: none;\n  border-left: 4px solid transparent;\n  border-radius: 10px;\n  transition: background .2s, color .2s;\n}\n.mi-lien:hover { background: #ffffff1a; color: #fff; }\n.mi-lien.actif {\n  background: #ffffff26;\n  color: #fff;\n  border-left-color: #2b7de0;\n}\n\n/* ---------- Page vide (Historique / État par équipement) ---------- */\n.mi-vide {\n  flex: 1;\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  gap: 6px;\n  min-height: 260px;\n  color: #4a6682;\n}\n.mi-vide h2 { margin: 0; color: #1b2f45; }\n.mi-vide p { margin: 0; }\n\n/* ---------- Formes décoratives discrètes ---------- */\n.mi-deco { position: absolute; z-index: 0; pointer-events: none; }\n.mi-deco-1 {\n  top: 60px; right: -70px;\n  width: 220px; height: 220px;\n  border-radius: 50%;\n  background: radial-gradient(circle at 30% 30%, #bcdcf7aa, #bcdcf700 70%);\n}\n.mi-deco-2 {\n  bottom: -90px; left: -90px;\n  width: 260px; height: 260px;\n  border-radius: 50%;\n  border: none;\n  background: radial-gradient(circle, #9ccaf055 0%, #9ccaf000 70%);\n}\n.mi-deco-3 {\n  bottom: -100px; right: -100px;\n  width: 280px; height: 280px;\n  border-radius: 50%;\n  background: radial-gradient(circle, #a8d2f666 0%, #a8d2f600 70%);\n}\n.mi-deco-4 {\n  top: 110px; left: 250px;\n  width: 54px; height: 54px;\n  border-radius: 14px;\n  border: 3px solid #8fc1ee40;\n  transform: rotate(18deg);\n}\n\n/* ---------- En-tête ---------- */\n.mi-barre {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 10px 16px;\n  padding: 14px 24px;\n  background: linear-gradient(180deg, #0a4a78, #0b3a5f);\n  color: #fff;\n  box-shadow: 0 4px 14px #0b2a4a33;\n}\n.mi-barre h1 {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  margin: 0 auto 0 0;\n  font-size: clamp(1.2rem, 2.4vw, 1.8rem);\n  font-weight: 700;\n}\n.mi-mode { font-size: .85rem; font-weight: 700; }\n.mi-separateur { width: 1px; height: 36px; background: #ffffff66; }\n.mi-choix { display: flex; gap: 8px; }\n.maison-iot button { cursor: pointer; font: inherit; font-weight: 700; }\n.mi-choix button {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 7px 14px;\n  font-size: .85rem;\n  border: 1px solid #ffffff88;\n  border-radius: 999px;\n  background: #4b5566;\n  color: #fff;\n}\n.mi-choix[aria-label=\"Occupation\"] button[aria-pressed=\"true\"] {\n  background: #138a1f;\n  border-color: #fff;\n}\n.mi-choix-groupe {\n  gap: 0;\n  padding: 3px;\n  border: 1px solid #ffffff88;\n  border-radius: 999px;\n  background: #4b5566;\n}\n.mi-choix-groupe button { border: none; background: transparent; }\n.mi-choix-groupe button[aria-pressed=\"true\"] { background: #2b7de0; }\n\n/* ---------- Grille des pièces ---------- */\n.mi-pieces {\n  flex: 1;\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n  padding: 18px 16px;\n  align-items: start;\n}\n.mi-piece {\n  border-radius: 12px 12px 14px 14px;\n  overflow: hidden;\n  background: #fff;\n  box-shadow: 0 6px 20px #1c4a7a1f, 0 1px 3px #1c4a7a14;\n}\n.mi-piece h2 {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  margin: 0;\n  padding: 14px 22px;\n  font-size: 1.6rem;\n  font-weight: 700;\n  color: #fff;\n  background: #05599b;\n}\n.mi-contenu { display: grid; gap: 12px; padding: 14px; }\n\n/* ---------- Cartes ---------- */\n.mi-cartes {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 12px;\n}\n.mi-carte {\n  display: flex;\n  align-items: flex-start;\n  gap: 12px;\n  padding: 12px;\n  background: #fff;\n  border: 1px solid #e3ebf2;\n  border-radius: 12px;\n  box-shadow: 0 2px 8px #24496614;\n}\n.mi-icone { color: #12304f; flex: none; margin-top: 4px; }\n.mi-corps { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }\n.mi-carte h3 { margin: 0; font-size: 1rem; font-weight: 700; color: #1b2f45; }\n\n.mi-temperature {\n  align-items: center;\n  background: #e6f1fc;\n  border-color: #d3e5f6;\n  padding: 14px 16px;\n}\n.mi-temperature .mi-corps { gap: 2px; margin-right: auto; }\n.mi-temperature strong { font-size: 2.1rem; line-height: 1.1; color: #0a4f87; }\n\n/* ---------- Jauge ---------- */\n.mi-jauge { width: 150px; flex: none; }\n.mi-jauge path { fill: none; stroke-width: 11; stroke-linecap: butt; }\n.mi-jauge-fond { stroke: #d5d9de; }\n.mi-jauge-texte { font-size: 14px; font-weight: 700; fill: #1b2f45; }\n.mi-jauge-borne { font-size: 9px; font-weight: 700; fill: #1b2f45; }\n\n/* ---------- Pastilles d'état ---------- */\n.mi-etat {\n  display: inline-block;\n  padding: 5px 18px;\n  border-radius: 8px;\n  font-size: .95rem;\n  font-weight: 700;\n}\n.mi-etat.ok { background: #d5f2dc; color: #1c7a44; }\n.mi-etat.ko { background: #fddcdc; color: #c0261c; }\n.mi-etat.neutre { background: #e4e7eb; color: #5b6572; }\n\n/* ---------- Interrupteur ---------- */\n.mi-commande { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }\n.mi-interrupteur {\n  position: relative;\n  width: 68px;\n  height: 36px;\n  padding: 0;\n  border: none;\n  border-radius: 999px;\n  background: #b9bec5;\n  transition: background .2s;\n}\n.mi-interrupteur::after {\n  content: '';\n  position: absolute;\n  top: 3px;\n  left: 3px;\n  width: 30px;\n  height: 30px;\n  border-radius: 50%;\n  background: #fff;\n  box-shadow: 0 1px 3px #0004;\n  transition: transform .2s;\n}\n.mi-interrupteur[aria-checked=\"true\"] { background: #0a63d8; }\n.mi-interrupteur[aria-checked=\"true\"]::after { transform: translateX(32px); }\n.mi-interrupteur:disabled { cursor: default; opacity: .8; }\n\n.maison-iot button:focus-visible { outline: 2px solid #ffa62b; outline-offset: 3px; }\n\n/* ---------- Footer horizontal ---------- */\n.mi-footer {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: space-between;\n  gap: 6px 16px;\n  margin: 0 16px 14px;\n  padding: 9px 18px;\n  font-size: .78rem;\n  font-weight: 600;\n  color: #4a6682;\n  background: #ffffffb3;\n  border: 1px solid #d3e5f6;\n  border-radius: 999px;\n  box-shadow: 0 2px 10px #1c4a7a14;\n}\n.mi-footer-gauche { display: inline-flex; align-items: center; gap: 8px; }\n.mi-point {\n  width: 8px; height: 8px;\n  border-radius: 50%;\n  background: #2fb35a;\n  box-shadow: 0 0 0 3px #2fb35a33;\n}\n\n/* ---------- Petits écrans ---------- */\n@media (max-width: 740px) {\n  .maison-iot { flex-direction: column; }\n  .mi-lateral { width: auto; padding: 8px; box-shadow: 0 4px 14px #0b2a4a33; }\n  .mi-lateral nav { flex-direction: row; overflow-x: auto; }\n  .mi-lien { white-space: nowrap; width: auto; }\n  .mi-pieces { grid-template-columns: 1fr; padding: 10px; }\n  .mi-emplacement { display: none; }\n  .mi-barre { padding: 12px; }\n  .mi-temperature { flex-wrap: wrap; }\n  .mi-footer { margin: 0 10px 10px; border-radius: 14px; justify-content: center; text-align: center; }\n  .mi-deco-4 { display: none; }\n}\n.mi-equipements { flex: 1; min-width: 0; padding: clamp(14px, 3vw, 30px); }\n.mi-equipements-entete {\n  display: flex; align-items: center; justify-content: space-between;\n  flex-wrap: wrap; gap: 10px; margin-bottom: 16px;\n}\n.mi-equipements-entete h2 { margin: 0; color: #12304f; font-size: 1.4rem; }\n.mi-equipements-entete button {\n  border: 0; border-radius: 8px; color: #fff; background: #0a4a78; padding: 8px 14px;\n}\n.mi-equipements-entete button:disabled { opacity: .65; cursor: default; }\n.mi-table-scroll { overflow-x: auto; background: #fff; border: 1px solid #cbdceb; border-radius: 12px; }\n.mi-equipements table { width: 100%; min-width: 590px; border-collapse: collapse; text-align: left; }\n.mi-equipements th, .mi-equipements td { padding: 12px 14px; border-bottom: 1px solid #e2ebf3; }\n.mi-equipements thead { background: #0b3a5f; color: #fff; }\n.mi-equipements tbody tr:last-child > * { border-bottom: 0; }\n.mi-equipements tbody tr:nth-child(even) { background: #f4f9ff; }\n.mi-equipements small { display: block; color: #4a6682; font-size: .82rem; }\n.mi-badge-statut { display: inline-block; padding: 3px 9px; border-radius: 8px; background: #e5f1fb; }\n.mi-badge-statut.online { color: #12623a; background: #d4f1dd; }\n.mi-badge-statut.offline { color: #9f251f; background: #f9dedb; }\n\n.mi-historique-filtres {\n  display: flex; flex-wrap: wrap; align-items: end; gap: .8rem; margin-bottom: 1rem;\n}\n.mi-historique-champ { display: grid; gap: .25rem; font-weight: 600; }\n.mi-historique-filtres input, .mi-historique-filtres select, .mi-historique-filtres button {\n  padding: .45rem .65rem; border: 1px solid #adbed0; border-radius: .4rem;\n  background: #fff; color: #12304f;\n}\n.mi-historique-filtres button { background: #12304f; color: #fff; }\n.mi-historique-filtres button:disabled { opacity: .65; }\n.mi-historique-cartes {\n  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: .8rem;\n}\n.mi-historique-carte { padding: .9rem; border: 1px solid #cbdceb; border-radius: .7rem; background: #fff; }\n.mi-historique-carte h3 { margin: 0 0 .6rem; color: #12304f; }\n.mi-historique-carte dl { display: grid; grid-template-columns: 1fr auto; column-gap: .65rem; row-gap: .4rem; margin: 0; }\n.mi-historique-carte dd { margin: 0; font-weight: 600; }\n.mi-historique-carte table { min-width: 0; }\n.mi-historique-carte table th, .mi-historique-carte table td { padding: .25rem .4rem; }\n</style>",
+        "noerr": 0,
+        "storeOutMessages": false,
+        "passthru": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 1510,
+        "y": 125,
+        "wires": [
+            [
+                "eceee9e00f42322e",
+                "17d29a58204e4582",
+                "d49cbb2cd128b313",
+                "e75a0c8ec8bd5386",
+                "3b10f5de35e84b38"
+            ]
+        ]
+    },
+    {
+        "id": "57e15dfd32f65cee",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "43e10eca2c51ca32",
+        "name": "eteindre ventilateur au depart(mode absence)",
+        "func": "const mode = msg.payload;\nconst ancienMode = context.get(\"modePrecedent\");\ncontext.set(\"modePrecedent\", mode);\n\nif (mode === ancienMode) {\n    return null;\n}\n\nif (mode === \"presence\") {\n    return [null, { reset: true }];\n}\n\nif (mode === \"absence\" && flow.get(\"etatVentilateurSalon\") === \"ON\") {\n    msg.payload = \"OFF\";\n    return [msg, null];\n}\n\nreturn null;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 810,
+        "y": 175,
+        "wires": [
+            [
+                "634c2c82643da65c"
+            ],
+            [
+                "fb683dede832d652"
+            ]
+        ]
+    },
+    {
+        "id": "eceee9e00f42322e",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Données et commandes du dashboard ",
+        "func": "if (typeof msg.topic === \"string\" && msg.topic.startsWith(\"dashboard/\") && !msg.topic.startsWith(\"dashboard/salon/\")) return null;\nconst capteurs = {\n    \"maison/salon/temperature/mesure\": \"temperature\",\n    \"maison/salon/mouvement/etat\": \"mouvement\",\n    \"maison/salon/porte/etat\": \"porte\",\n    \"maison/salon/eclairage/etat\": \"lampe\",\n    \"maison/salon/ventilateur/etat\": \"ventilateur\"\n};\n\nconst sorties = [null, null, null, null, null];\nconst etat = context.get(\"etatSalon\") || {};\nconst occupation = flow.get(\"modeMaison\") || \"presence\";\nlet pilotage = flow.get(\"modePilotage\") || \"automatique\";\nconst champ = capteurs[msg.topic];\n\nif (Object.hasOwn(capteurs, msg.topic)) {\n    const valeur = msg.payload?.valeur;\n    const valide = champ === \"temperature\"\n        ? Number.isFinite(valeur)\n        : valeur === \"ON\" || valeur === \"OFF\";\n\n    if (!valide) return null;\n\n    etat[champ] = valeur;\n    context.set(\"etatSalon\", etat);\n} else {\n    switch (msg.topic) {\n        case \"dashboard/salon/occupation\":\n            if (![\"presence\", \"absence\"].includes(msg.payload)) return null;\n            sorties[1] = { payload: msg.payload };\n            return sorties;\n\n        case \"dashboard/salon/pilotage\":\n            if (![\"automatique\", \"manuel\"].includes(msg.payload)) return null;\n\n            if (pilotage !== msg.payload && msg.payload === \"automatique\") {\n                sorties[4] = { reset: true };\n            }\n\n            pilotage = msg.payload;\n            flow.set(\"modePilotage\", pilotage);\n            break;\n\n        case \"dashboard/salon/lampe\":\n        case \"dashboard/salon/ventilateur\":\n            if (occupation !== \"presence\" || pilotage !== \"manuel\") return null;\n            if (![\"ON\", \"OFF\"].includes(msg.payload)) return null;\n\n            const sortie = msg.topic === \"dashboard/salon/lampe\" ? 2 : 3;\n            sorties[sortie] = { payload: msg.payload, commandeManuelle: true };\n            return sorties;\n\n        case \"dashboard/salon/sync\":\n            break;\n\n        default:\n            if (![\"presence\", \"absence\"].includes(msg.payload)) return null;\n    }\n}\n\nsorties[0] = {\n    topic: \"dashboard/salon/etat\",\n    payload: { ...etat, occupation, pilotage }\n};\nreturn sorties;",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "if (flow.get(\"modeMaison\") === undefined) {\n    flow.set(\"modeMaison\", \"presence\");\n}\nif (flow.get(\"modePilotage\") === undefined) {\n    flow.set(\"modePilotage\", \"automatique\");\n}",
+        "finalize": "",
+        "libs": [],
+        "x": 1910,
+        "y": 200,
+        "wires": [
+            [
+                "0067c6a214ca772c",
+                "a8cee279b20c0312"
+            ],
+            [
+                "b40dafa875aacb41"
+            ],
+            [
+                "ddc60ed2d2c782ad"
+            ],
+            [
+                "e2826aa4a6583760"
+            ],
+            [
+                "fb683dede832d652"
+            ]
+        ]
+    },
+    {
+        "id": "17d29a58204e4582",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Demander etat equipement",
+        "func": "if (msg.topic !== \"dashboard/navigation\" ||\n    msg.payload !== \"equipements\" ||\n    typeof msg.demande !== \"string\") {\n    return null;\n}\n\nreturn {\n    topic: \"equipements/resultat\",\n    demande: msg.demande,\n    disponibilitesEquipements: flow.get('disponibilitesEquipements'),\n    _client: msg._client\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 85,
+        "wires": [
+            [
+                "5b030c86b2404dd5"
+            ]
+        ]
+    },
+    {
+        "id": "5b030c86b2404dd5",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Lire les équipements",
+        "query": "SELECT\n    id_equipement,\n    CASE split_part(id_equipement, '_', 1)\n        WHEN 'temperature' THEN 'Capteur de température'\n        WHEN 'mouvement' THEN 'Détecteur de mouvement'\n        WHEN 'porte' THEN 'Capteur d''ouverture de porte'\n        WHEN 'lampe' THEN 'Lampe'\n        WHEN 'ventilateur' THEN 'Ventilateur'\n        ELSE initcap(split_part(id_equipement, '_', 1))\n    END AS nom,\n    CASE\n        WHEN split_part(id_equipement, '_', 1) IN ('lampe', 'ventilateur')\n            THEN 'Actionneur'\n        WHEN split_part(id_equipement, '_', 1) IN ('temperature', 'mouvement', 'porte')\n            THEN 'Capteur'\n        ELSE '—'\n    END AS type,\n    initcap(split_part(id_equipement, '_', 2)) AS emplacement,\n    \"etat/mesure\" AS etat,\n    horodatage_etat AS horodatage_action\nFROM equipements\nORDER BY emplacement, nom;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 2430,
+        "y": 85,
+        "wires": [
+            [
+                "0067c6a214ca772c"
+            ]
+        ]
+    },
+    {
+        "id": "d49cbb2cd128b313",
+        "type": "link out",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Dashboard vers chambre",
+        "mode": "link",
+        "links": [
+            "2347fd0a201b2363"
+        ],
+        "x": 1740,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "54816572e3ca24d6",
+        "type": "link in",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Etat chambre",
+        "links": [
+            "bfec4006fe41796d"
+        ],
+        "x": 1335,
+        "y": 100,
+        "wires": [
+            [
+                "0067c6a214ca772c"
+            ]
+        ]
+    },
+    {
+        "id": "a8cee279b20c0312",
+        "type": "link out",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Modes maison vers chambre",
+        "mode": "link",
+        "links": [
+            "1242b27ba3391177"
+        ],
+        "x": 2160,
+        "y": 190,
+        "wires": []
+    },
+    {
+        "id": "84dae1892094d7f8",
+        "type": "link in",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Demandes maison depuis chambre",
+        "links": [
+            "e4c852e1c9238773"
+        ],
+        "x": 1510,
+        "y": 220,
+        "wires": [
+            [
+                "eceee9e00f42322e"
+            ]
+        ]
+    },
+    {
+        "id": "4051910b0890c4d1",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "c7d8c722fb145c62",
+        "name": "Retour lampe",
+        "func": "if (msg.topic !== \"maison/salon/eclairage/etat\") return null;\nconst valeur = msg.payload?.valeur;\nif (valeur !== \"ON\" && valeur !== \"OFF\") return null;\nmsg.payload = valeur;\nflow.set(\"etatLampeSalon\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 970,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ef7ed1f7baea9492",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "c7d8c722fb145c62",
+        "name": "Retour Ventilateur",
+        "func": "if (msg.topic !== \"maison/salon/ventilateur/etat\") {\n    return null;\n}\nconst valeur = msg.payload?.valeur;\nif (valeur !== \"ON\" && valeur !== \"OFF\") return null;\nmsg.payload = valeur;\nflow.set(\"etatVentilateurSalon\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 1030,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "40ed24fead23ef26",
+        "type": "inject",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Initialiser le salon",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "payload": "",
+        "payloadType": "date",
+        "x": 1110,
+        "y": 1390,
+        "wires": [
+            [
+                "93807a385851876b"
+            ]
+        ]
+    },
+    {
+        "id": "93807a385851876b",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Initialiser les équipements salon",
+        "query": "INSERT INTO equipements (id_equipement, piece, unite)\nVALUES\n    ('temperature_salon', 'salon', '°C'),\n    ('mouvement_salon', 'salon', NULL),\n    ('porte_salon', 'salon', NULL),\n    ('lampe_salon', 'salon', NULL),\n    ('ventilateur_salon', 'salon', NULL)\nON CONFLICT (id_equipement) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1390,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "379e4aa90439e0fb",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Enregistrer alerte",
+        "query": "INSERT INTO alertes (id_message, id_equipement, piece, type_evenement, horodatage, message)\nVALUES ($1, $2, $3, $4, $5, $6)\nON CONFLICT (id_message) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1455,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4116a0bfb885852e",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "b53dc3fd1bea6225",
+        "name": "Préparer alerte SQL",
+        "func": "const source = /^maison\\/(salon|chambre)\\/(porte|mouvement)\\/etat$/.exec(msg.topic || \"\");\nif (!source || typeof msg.payload !== \"string\" || !msg.payload.trim() ||\n    typeof msg._msgid !== \"string\" || !msg._msgid) {\n    return null;\n}\n\nconst [, piece, capteur] = source;\nconst typeEvenement = capteur === \"porte\" ? \"ouverture_porte\" : \"mouvement\";\nmsg.params = [\n    msg._msgid,\n    capteur + \"_\" + piece,\n    piece,\n    typeEvenement,\n    new Date().toISOString(),\n    msg.payload\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1455,
+        "wires": [
+            [
+                "379e4aa90439e0fb"
+            ]
+        ]
+    },
+    {
+        "id": "e75a0c8ec8bd5386",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Demander les alertes",
+        "func": "if (msg.topic !== \"dashboard/navigation\" ||\n    msg.payload !== \"alertes\" ||\n    typeof msg.demande !== \"string\" ||\n    !msg.demande) {\n    return null;\n}\n\nconst filtres = msg.filtres || { mode: \"recent\" };\n\nlet params;\n\nif (filtres.mode === \"recent\") {\n    params = [null, null];\n} else if (\n    filtres.mode === \"jour\" ||\n    filtres.mode === \"intervalle\"\n) {\n    const { debut, fin } = filtres;\n\n    const isoUtc = /^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$/;\n\n    if (\n        typeof debut !== \"string\" ||\n        typeof fin !== \"string\" ||\n        !isoUtc.test(debut) ||\n        !isoUtc.test(fin) ||\n        !(Date.parse(debut) < Date.parse(fin))\n    ) {\n        return null;\n    }\n\n    params = [debut, fin];\n} else {\n    return null;\n}\n\nreturn {\n    topic: \"alertes/resultat\",\n    demande: msg.demande,\n    params,\n    _client: msg._client\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 130,
+        "wires": [
+            [
+                "60a42aaebf59a880"
+            ]
+        ]
+    },
+    {
+        "id": "60a42aaebf59a880",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Lire les alertes",
+        "query": "SELECT id_alerte,\n       horodatage,\n       CASE piece\n           WHEN 'salon' THEN 'Salon'\n           WHEN 'chambre' THEN 'Chambre'\n           ELSE initcap(piece)\n       END AS piece,\n       CASE type_evenement\n           WHEN 'ouverture_porte' THEN 'Ouverture de porte'\n           WHEN 'mouvement' THEN 'Mouvement détecté'\n           ELSE type_evenement\n       END AS evenement,\n       message\nFROM alertes\nWHERE ($1::timestamptz IS NULL\n       OR horodatage >= $1::timestamptz)\n  AND ($2::timestamptz IS NULL\n       OR horodatage < $2::timestamptz)\nORDER BY horodatage DESC, id_alerte DESC\nLIMIT CASE\n    WHEN $1::timestamptz IS NULL THEN 10\n    ELSE NULL\nEND;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 2430,
+        "y": 130,
+        "wires": [
+            [
+                "0067c6a214ca772c"
+            ]
+        ]
+    },
+    {
+        "id": "3b10f5de35e84b38",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Demander l’historique",
+        "func": "if (msg.topic !== 'dashboard/navigation' || msg.payload !== 'historique' ||\n    typeof msg.demande !== 'string' || !msg.demande) return null;\n\nconst { piece, debut, fin } = msg.filtres || {};\nconst isoUtc = /^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}Z$/;\nif ((piece !== 'salon' && piece !== 'chambre') ||\n    typeof debut !== 'string' || typeof fin !== 'string' || !isoUtc.test(debut) || !isoUtc.test(fin) ||\n    !(Date.parse(debut) < Date.parse(fin))) return null;\n\nmsg.topic = 'historique/resultat';\nmsg.params = [piece, debut, fin];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 235,
+        "wires": [
+            [
+                "cd0d5fc7a85e4be7"
+            ]
+        ]
+    },
+    {
+        "id": "cd0d5fc7a85e4be7",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Lire la synthèse de l’historique",
+        "query": "WITH temperature AS (\n    SELECT ROUND(AVG(valeur), 2) AS moyenne, COUNT(*) AS mesures\n    FROM mesures_temperature\n    WHERE id_capteur = 'temperature_' || $1::text\n      AND horodatage >= $2::timestamptz AND horodatage < $3::timestamptz\n), mouvement AS (\n    SELECT COUNT(*) FILTER (WHERE valeur = 'ON') AS on_count,\n           COUNT(*) FILTER (WHERE valeur = 'OFF') AS off_count\n    FROM evenements_mouvement\n    WHERE id_capteur = 'mouvement_' || $1::text\n      AND horodatage >= $2::timestamptz AND horodatage < $3::timestamptz\n), commande AS (\n    SELECT COUNT(*) FILTER (WHERE id_equipement = 'lampe_' || $1::text AND valeur = 'ON') AS lampe_on,\n           COUNT(*) FILTER (WHERE id_equipement = 'lampe_' || $1::text AND valeur = 'OFF') AS lampe_off,\n           COUNT(*) FILTER (WHERE id_equipement = 'ventilateur_' || $1::text AND valeur = 'ON') AS ventilateur_on,\n           COUNT(*) FILTER (WHERE id_equipement = 'ventilateur_' || $1::text AND valeur = 'OFF') AS ventilateur_off\n    FROM commandes_actionneurs\n    WHERE id_equipement IN ('lampe_' || $1::text, 'ventilateur_' || $1::text)\n      AND horodatage >= $2::timestamptz AND horodatage < $3::timestamptz\n), porte AS (\n    SELECT COUNT(*) FILTER (WHERE valeur = 'ON') AS ouvertes,\n           COUNT(*) FILTER (WHERE valeur = 'OFF') AS fermees\n    FROM evenements_porte\n    WHERE id_capteur = 'porte_' || $1::text\n      AND horodatage >= $2::timestamptz AND horodatage < $3::timestamptz\n)\nSELECT to_jsonb(temperature) AS temperature, to_jsonb(mouvement) AS mouvement,\n       to_jsonb(commande) AS commande, to_jsonb(porte) AS porte\nFROM temperature CROSS JOIN mouvement CROSS JOIN commande CROSS JOIN porte;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 2430,
+        "y": 235,
+        "wires": [
+            [
+                "0067c6a214ca772c"
+            ]
+        ]
+    },
+    {
+        "id": "80c45f7e1dcb4998",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Préparer état porte SQL",
+        "func": "const source = /^maison\\/(salon|chambre)\\/porte\\/etat$/.exec(msg.topic || '');\nconst { horodatage, valeur } = msg.payload || {};\nif (!source || msg.retain === true || (valeur !== 'ON' && valeur !== 'OFF') ||\n    typeof horodatage !== 'string' || !Number.isFinite(Date.parse(horodatage))) return null;\nmsg.params = ['porte_' + source[1], horodatage, valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1670,
+        "y": 875,
+        "wires": [
+            [
+                "53b3827c7e04451c"
+            ]
+        ]
+    },
+    {
+        "id": "53b3827c7e04451c",
+        "type": "postgresql",
+        "z": "69b38b45d5ad5a53",
+        "g": "845bfbfbed341ddb",
+        "name": "Enregistrer l’état de la porte",
+        "query": "INSERT INTO evenements_porte (id_capteur, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1990,
+        "y": 875,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "802f4f33a848413b",
+        "type": "inject",
+        "z": "69b38b45d5ad5a53",
+        "name": "Test message invalid",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"id\":\"lampe_salon\",\"horodatage\":\"2026-12-16T12:00:00Z\",\"valeur\":\"INVALIDE\"}",
+        "payloadType": "str",
+        "x": 2150,
+        "y": 560,
+        "wires": [
+            [
+                "64b5f55640aac331"
+            ]
+        ]
+    },
+    {
+        "id": "06c44a91e02d43e3",
+        "type": "mqtt in",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Disponibilité des objets",
+        "topic": "maison/+/+/statut",
+        "qos": "1",
+        "datatype": "utf8",
+        "broker": "0f10b3c5221f6942",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 1490,
+        "y": 288,
+        "wires": [
+            [
+                "ceb21c74c9794704"
+            ]
+        ]
+    },
+    {
+        "id": "f4a1a9fc606d40c1",
+        "type": "status",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "État de la connexion MQTT",
+        "scope": [
+            "06c44a91e02d43e3"
+        ],
+        "x": 1730,
+        "y": 288,
+        "wires": [
+            [
+                "ceb21c74c9794704"
+            ]
+        ]
+    },
+    {
+        "id": "ceb21c74c9794704",
+        "type": "function",
+        "z": "69b38b45d5ad5a53",
+        "g": "e94d3df50efbb4ec",
+        "name": "Mémoriser la disponibilité MQTT",
+        "func": "const precedent = flow.get('disponibilitesEquipements') || { revision: 0, etats: {} };\nlet etats;\n\nif (msg.status) {\n    if (msg.status.fill === 'green' || Object.keys(precedent.etats).length === 0) return null;\n    etats = {};\n} else {\n    const topic = /^maison\\/(salon|chambre)\\/(temperature|mouvement|porte|eclairage|ventilateur)\\/statut$/.exec(msg.topic || '');\n    if (!topic || !['online', 'offline'].includes(msg.payload)) return null;\n\n    const id = (topic[2] === 'eclairage' ? 'lampe' : topic[2]) + '_' + topic[1];\n    if (precedent.etats[id] === msg.payload) return null;\n    etats = { ...precedent.etats, [id]: msg.payload };\n}\n\nconst snapshot = { revision: Math.max(Date.now(), precedent.revision + 1), etats };\nflow.set('disponibilitesEquipements', snapshot);\nreturn { topic: 'equipements/disponibilites', payload: snapshot };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2040,
+        "y": 288,
+        "wires": [
+            [
+                "0067c6a214ca772c"
+            ]
+        ]
+    },
+    {
+        "id": "ed36c4842b11d1c6",
+        "type": "mqtt in",
+        "z": "6316e690b302f20e",
+        "name": "",
+        "topic": "maison/chambre/#",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "0f10b3c5221f6942",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 710,
+        "wires": [
+            [
+                "2f555ae2b43b2024",
+                "cf9853117598dd20",
+                "d66a1b02bee7d4fc",
+                "d2b89d869b08614e",
+                "c4ce130cfed7891e"
+            ]
+        ]
+    },
+    {
+        "id": "465eb3b9b9f5d276",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Mouvement ON/OFF",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2430,
+        "y": 430,
+        "wires": []
+    },
+    {
+        "id": "2f555ae2b43b2024",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "les msg de mvmt",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/chambre/mouvement/etat",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 490,
+        "wires": [
+            [
+                "afaf3ae74b914c3c"
+            ]
+        ]
+    },
+    {
+        "id": "d5a9b51b02837269",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Mouvement détecté",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "ON",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "OFF",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1345,
+        "y": 490,
+        "wires": [
+            [
+                "edd9e0c9758f5117",
+                "d3e44417759cd813",
+                "fd65f28f61bd8f64"
+            ],
+            [
+                "edd9e0c9758f5117"
+            ]
+        ]
+    },
+    {
+        "id": "94afd67be874e627",
+        "type": "mqtt out",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Commande lampe",
+        "topic": "maison/chambre/eclairage/commande",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0f10b3c5221f6942",
+        "x": 2430,
+        "y": 490,
+        "wires": []
+    },
+    {
+        "id": "cf9853117598dd20",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Filtrer Porte",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/chambre/porte/etat",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 820,
+        "wires": [
+            [
+                "5582508d68bb3840"
+            ]
+        ]
+    },
+    {
+        "id": "c151805bf01e11c6",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Porte ouverte",
+        "property": "payload.valeur = \"ON\" and $not(retain = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1110,
+        "y": 820,
+        "wires": [
+            [
+                "968ce74fa72a05f1",
+                "156ac1fc7f05967f"
+            ]
+        ]
+    },
+    {
+        "id": "ded79e5133acedfb",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Alerte Porte.",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1600,
+        "y": 785,
+        "wires": []
+    },
+    {
+        "id": "5582508d68bb3840",
+        "type": "json",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 820,
+        "wires": [
+            [
+                "38ae5596fb883c34"
+            ]
+        ]
+    },
+    {
+        "id": "afaf3ae74b914c3c",
+        "type": "json",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 490,
+        "wires": [
+            [
+                "89d8e19c9d078789",
+                "17f4960e9cf5f404"
+            ]
+        ]
+    },
+    {
+        "id": "6e22d1c06c24f86b",
+        "type": "change",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Extraire ON/OFF",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload.valeur",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1110,
+        "y": 490,
+        "wires": [
+            [
+                "d5a9b51b02837269"
+            ]
+        ]
+    },
+    {
+        "id": "89d8e19c9d078789",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Mouvement",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 875,
+        "y": 415,
+        "wires": []
+    },
+    {
+        "id": "6e95a1677cb9f795",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Commande JSON",
+        "func": "msg.payload = JSON.stringify({\n    id: \"lampe_chambre\",\n    horodatage: new Date().toISOString(),\n    valeur: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 490,
+        "wires": [
+            [
+                "465eb3b9b9f5d276",
+                "94afd67be874e627"
+            ]
+        ]
+    },
+    {
+        "id": "38ae5596fb883c34",
+        "type": "rbe",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Changement Porte",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload.valeur",
+        "topi": "topic",
+        "x": 875,
+        "y": 820,
+        "wires": [
+            [
+                "c151805bf01e11c6",
+                "a7728a2d82254cf0"
+            ]
+        ]
+    },
+    {
+        "id": "aab33d170aa93701",
+        "type": "change",
+        "z": "6316e690b302f20e",
+        "g": "2c9f8543261a88f6",
+        "name": "ModeMaison",
+        "rules": [
+            {
+                "t": "set",
+                "p": "modeMaison",
+                "pt": "flow",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 720,
+        "y": 125,
+        "wires": [
+            [
+                "6c4ab0e428e9a8c0",
+                "1ecdb610466e063b",
+                "2853ecf4b485a86c"
+            ]
+        ]
+    },
+    {
+        "id": "968ce74fa72a05f1",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Maison absente",
+        "property": "modeMaison",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "absence",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1345,
+        "y": 820,
+        "wires": [
+            [
+                "ded79e5133acedfb",
+                "f73a1584477f4507"
+            ]
+        ]
+    },
+    {
+        "id": "156ac1fc7f05967f",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Ouverture détecté ",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1345,
+        "y": 875,
+        "wires": []
+    },
+    {
+        "id": "d66a1b02bee7d4fc",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Filtrer température",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "maison/chambre/temperature/mesure",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 680,
+        "wires": [
+            [
+                "3606e72bf0baba2e"
+            ]
+        ]
+    },
+    {
+        "id": "3606e72bf0baba2e",
+        "type": "json",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "json",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 680,
+        "wires": [
+            [
+                "36648dad5fb77794",
+                "f04f0e3ca9c41c27",
+                "429bbdeadcdc6335"
+            ]
+        ]
+    },
+    {
+        "id": "36648dad5fb77794",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Température chambre",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 875,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "f04f0e3ca9c41c27",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Decider ventilation",
+        "func": "if (flow.get(\"modeMaison\") === \"absence\") return null;\n// Lire la température de la chambre en °C\nconst temperature = msg.payload.valeur;\n\nif (typeof temperature !== \"number\") {\n    return null;\n}\n\nif (temperature >= 27) {\n    msg.payload = \"ON\";\n} else if (temperature <= 24) {\n    msg.payload = \"OFF\";\n} else {\n    // Entre les deux seuils, le ventilateur garde son état\n    return null;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 680,
+        "wires": [
+            [
+                "1611159a9f4c8a61"
+            ]
+        ]
+    },
+    {
+        "id": "1611159a9f4c8a61",
+        "type": "rbe",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Bloquer Commande",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload",
+        "topi": "topic",
+        "x": 1110,
+        "y": 680,
+        "wires": [
+            [
+                "4db987c2fee4bb15"
+            ]
+        ]
+    },
+    {
+        "id": "ca2eda5b272b770a",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Commande JSON",
+        "func": "// Préparer la commande que Chambre/actionneurs/capteur-ventilateur.py va recevoir\nmsg.payload = JSON.stringify({\n    id: \"ventilateur_chambre\",\n    horodatage: new Date().toISOString(),\n    valeur: msg.payload\n});\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 2160,
+        "y": 680,
+        "wires": [
+            [
+                "e149d6076eaa1f4b",
+                "762fb5785fabe4d9"
+            ]
+        ]
+    },
+    {
+        "id": "762fb5785fabe4d9",
+        "type": "mqtt out",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Commander ventilateur ",
+        "topic": "maison/chambre/ventilateur/commande",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "0f10b3c5221f6942",
+        "x": 2430,
+        "y": 680,
+        "wires": []
+    },
+    {
+        "id": "e149d6076eaa1f4b",
+        "type": "debug",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Ventilation ON/OFF",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2430,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "247351a6f4314ead",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Enregistrer température",
+        "query": "INSERT INTO mesures_temperature (id_capteur, horodatage, valeur, unite)\nVALUES ($1, $2, $3, $4)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1205,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "429bbdeadcdc6335",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "préparer mesure SQL",
+        "func": "const mesure = msg.payload;\nmsg.params = [mesure.id, mesure.horodatage, mesure.valeur, mesure.unite];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1205,
+        "wires": [
+            [
+                "247351a6f4314ead"
+            ]
+        ]
+    },
+    {
+        "id": "f6b99eec95864125",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Préparer mvm SQL",
+        "func": "const mouvement = msg.payload;\nmsg.params = [mouvement.id, mouvement.horodatage, mouvement.valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1145,
+        "wires": [
+            [
+                "d0d08a8eef6f538b"
+            ]
+        ]
+    },
+    {
+        "id": "17f4960e9cf5f404",
+        "type": "rbe",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Changement mouvement",
+        "func": "rbe",
+        "gap": "",
+        "start": "",
+        "inout": "out",
+        "septopics": true,
+        "property": "payload.valeur",
+        "topi": "topic",
+        "x": 875,
+        "y": 490,
+        "wires": [
+            [
+                "f6b99eec95864125",
+                "6e22d1c06c24f86b"
+            ]
+        ]
+    },
+    {
+        "id": "d0d08a8eef6f538b",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Enregistrer mouvement",
+        "query": "INSERT INTO evenements_mouvement (id_capteur, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1145,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f2440f6cb1cad148",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Préparer état equipement",
+        "func": "const equipement = msg.payload;\nmsg.params = [equipement.id, equipement.valeur, equipement.horodatage];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1265,
+        "wires": [
+            [
+                "82f3f87709e9e882"
+            ]
+        ]
+    },
+    {
+        "id": "a0bf97357453e8f9",
+        "type": "json",
+        "z": "6316e690b302f20e",
+        "g": "c3031cd252f70418",
+        "name": "JSON etat equipement",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 640,
+        "y": 1000,
+        "wires": [
+            [
+                "f2440f6cb1cad148",
+                "2853ecf4b485a86c",
+                "5c0a761afcc6cd2a",
+                "8a6592b4c6c9bdfa"
+            ]
+        ]
+    },
+    {
+        "id": "82f3f87709e9e882",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "enregistrer etat equipement",
+        "query": "INSERT INTO equipements (id_equipement, piece, \"etat/mesure\", horodatage_etat, unite)\nVALUES ($1, 'chambre', $2, $3, CASE WHEN $1 = 'temperature_chambre' THEN '°C' ELSE NULL END)\nON CONFLICT (id_equipement) DO UPDATE\nSET \"etat/mesure\" = EXCLUDED.\"etat/mesure\", horodatage_etat = EXCLUDED.horodatage_etat\nWHERE equipements.horodatage_etat IS NULL\n   OR equipements.horodatage_etat < EXCLUDED.horodatage_etat;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1265,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d2b89d869b08614e",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "c3031cd252f70418",
+        "name": "Filtrer etat equipement",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "regex",
+                "v": "^maison/chambre/((eclairage|ventilateur|porte|mouvement)/etat|temperature/mesure)$",
+                "vt": "str",
+                "case": false
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 1000,
+        "wires": [
+            [
+                "a0bf97357453e8f9"
+            ]
+        ]
+    },
+    {
+        "id": "c4ce130cfed7891e",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "filtrer commandes actionneurs ",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "regex",
+                "v": "^maison/chambre/(eclairage|ventilateur)/commande$",
+                "vt": "str",
+                "case": false
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 420,
+        "y": 1325,
+        "wires": [
+            [
+                "631e2bd1f67eecc7"
+            ]
+        ]
+    },
+    {
+        "id": "631e2bd1f67eecc7",
+        "type": "json",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "JSON etat commande actionneurs",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 740,
+        "y": 1320,
+        "wires": [
+            [
+                "3ec4c9ebc4446acc"
+            ]
+        ]
+    },
+    {
+        "id": "3ec4c9ebc4446acc",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "preparer commande actionneur",
+        "func": "const commande = msg.payload;\n\nif (!commande || !commande.id) {\n    node.error(\"Commande sans identifiant id\", msg);\n    return null;\n}\n\nmsg.params = [commande.id, commande.horodatage, commande.valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1325,
+        "wires": [
+            [
+                "7df2eaa3ece95d57"
+            ]
+        ]
+    },
+    {
+        "id": "7df2eaa3ece95d57",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "enregistrer commande actionneur",
+        "query": "WITH equipement AS (\n    INSERT INTO equipements (id_equipement, piece)\n    VALUES ($1, 'chambre')\n    ON CONFLICT (id_equipement) DO NOTHING\n)\nINSERT INTO commandes_actionneurs (id_equipement, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_equipement, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1325,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "edd9e0c9758f5117",
+        "type": "trigger",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Extinction lampe après 30 s",
+        "op1": "",
+        "op2": "OFF",
+        "op1type": "nul",
+        "op2type": "str",
+        "duration": "30",
+        "extend": false,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "ON",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 1,
+        "x": 1600,
+        "y": 420,
+        "wires": [
+            [
+                "d3e44417759cd813"
+            ]
+        ]
+    },
+    {
+        "id": "9bd3e5a48339980e",
+        "type": "ui-notification",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "ui": "ef151313d06b02fe",
+        "position": "top right",
+        "colorDefault": false,
+        "color": "#b54708",
+        "displayTime": "8",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Fermer",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "showInput": false,
+        "inputType": "text",
+        "inputLabel": "",
+        "raw": false,
+        "className": "",
+        "name": "Notif alerte porte",
+        "x": 2160,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f73a1584477f4507",
+        "type": "change",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Message alerte Porte!",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alerte ! La porte de la chambre vient de s’ouvrir en mode absence.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1880,
+        "y": 820,
+        "wires": [
+            [
+                "9bd3e5a48339980e",
+                "d5b41fe8b19df915"
+            ]
+        ]
+    },
+    {
+        "id": "d3e44417759cd813",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Autoriser Commande lampe ",
+        "property": "$not($flowContext(\"modeMaison\") = \"absence\") and ($not($flowContext(\"modePilotage\") = \"manuel\") or commandeManuelle = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1880,
+        "y": 490,
+        "wires": [
+            [
+                "6e95a1677cb9f795"
+            ]
+        ]
+    },
+    {
+        "id": "4db987c2fee4bb15",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "246a8afe22ce46f1",
+        "name": "Autoriser Commande Ventilateur",
+        "property": "$not($flowContext(\"modeMaison\") = \"absence\") and ($not($flowContext(\"modePilotage\") = \"manuel\") or commandeManuelle = true)",
+        "propertyType": "jsonata",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1600,
+        "y": 680,
+        "wires": [
+            [
+                "ca2eda5b272b770a"
+            ]
+        ]
+    },
+    {
+        "id": "fd65f28f61bd8f64",
+        "type": "switch",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Alerte Mouvement en absence",
+        "property": "modeMaison",
+        "propertyType": "flow",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "absence",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 1600,
+        "y": 365,
+        "wires": [
+            [
+                "0156e8748d8500a2"
+            ]
+        ]
+    },
+    {
+        "id": "786b2c4b2e9c29b4",
+        "type": "ui-notification",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "ui": "ef151313d06b02fe",
+        "position": "top right",
+        "colorDefault": false,
+        "color": "#b54708",
+        "displayTime": "8",
+        "showCountdown": true,
+        "outputs": 1,
+        "allowDismiss": true,
+        "dismissText": "Fermer",
+        "allowConfirm": false,
+        "confirmText": "Confirm",
+        "showInput": false,
+        "inputType": "text",
+        "inputLabel": "",
+        "raw": false,
+        "className": "",
+        "name": "Notif alerte mouvement",
+        "x": 2160,
+        "y": 365,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0156e8748d8500a2",
+        "type": "change",
+        "z": "6316e690b302f20e",
+        "g": "2299ed9441c93d48",
+        "name": "Message alerte Mouvement!",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "Alerte ! Un mouvement a été détecté dans la chambre en mode absence.",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1880,
+        "y": 365,
+        "wires": [
+            [
+                "786b2c4b2e9c29b4",
+                "d5b41fe8b19df915"
+            ]
+        ]
+    },
+    {
+        "id": "6c4ab0e428e9a8c0",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "2c9f8543261a88f6",
+        "name": "eteindre lampe au depart(mode absence)",
+        "func": "const modePrecedent = context.get(\"modePrecedent\");\nconst nouveauMode = msg.payload;\ncontext.set(\"modePrecedent\", nouveauMode);\n\nif (nouveauMode !== \"absence\" || modePrecedent === \"absence\") {\n    return null;\n}\n\nif (flow.get(\"etatLampeChambre\") !== \"ON\") {\n    return null;\n}\n\nmsg.payload = \"OFF\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1020,
+        "y": 95,
+        "wires": [
+            [
+                "6e95a1677cb9f795"
+            ]
+        ]
+    },
+    {
+        "id": "1ecdb610466e063b",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "2c9f8543261a88f6",
+        "name": "eteindre ventilateur au depart(mode absence)",
+        "func": "const mode = msg.payload;\nconst ancienMode = context.get(\"modePrecedent\");\ncontext.set(\"modePrecedent\", mode);\n\nif (mode === ancienMode) {\n    return null;\n}\n\nif (mode === \"presence\") {\n    return [null, { reset: true }];\n}\n\nif (mode === \"absence\" && flow.get(\"etatVentilateurChambre\") === \"ON\") {\n    msg.payload = \"OFF\";\n    return [msg, null];\n}\n\nreturn null;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1020,
+        "y": 160,
+        "wires": [
+            [
+                "ca2eda5b272b770a"
+            ],
+            [
+                "1611159a9f4c8a61"
+            ]
+        ]
+    },
+    {
+        "id": "2853ecf4b485a86c",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "9f9b325562f01795",
+        "name": "Données et commandes du dashboard ",
+        "func": "if (typeof msg.topic === \"string\" && msg.topic.startsWith(\"dashboard/\") && !msg.topic.startsWith(\"dashboard/chambre/\")) return null;\nconst capteurs = {\n    \"maison/chambre/temperature/mesure\": \"temperature\",\n    \"maison/chambre/mouvement/etat\": \"mouvement\",\n    \"maison/chambre/porte/etat\": \"porte\",\n    \"maison/chambre/eclairage/etat\": \"lampe\",\n    \"maison/chambre/ventilateur/etat\": \"ventilateur\"\n};\n\nconst sorties = [null, null, null, null, null];\nconst etat = context.get(\"etatChambre\") || {};\nconst occupation = flow.get(\"modeMaison\") || \"presence\";\nlet pilotage = flow.get(\"modePilotage\") || \"automatique\";\nconst champ = capteurs[msg.topic];\n\nif (Object.hasOwn(capteurs, msg.topic)) {\n    const valeur = msg.payload?.valeur;\n    const valide = champ === \"temperature\"\n        ? Number.isFinite(valeur)\n        : valeur === \"ON\" || valeur === \"OFF\";\n\n    if (!valide) return null;\n\n    etat[champ] = valeur;\n    context.set(\"etatChambre\", etat);\n} else {\n    switch (msg.topic) {\n        case \"dashboard/chambre/occupation\":\n            if (![\"presence\", \"absence\"].includes(msg.payload)) return null;\n            sorties[1] = { payload: msg.payload };\n            return sorties;\n\n        case \"dashboard/chambre/pilotage\":\n            if (![\"automatique\", \"manuel\"].includes(msg.payload)) return null;\n\n            if (pilotage !== msg.payload && msg.payload === \"automatique\") {\n                sorties[4] = { reset: true };\n            }\n\n            pilotage = msg.payload;\n            flow.set(\"modePilotage\", pilotage);\n            break;\n\n        case \"dashboard/chambre/lampe\":\n        case \"dashboard/chambre/ventilateur\":\n            if (occupation !== \"presence\" || pilotage !== \"manuel\") return null;\n            if (![\"ON\", \"OFF\"].includes(msg.payload)) return null;\n\n            const sortie = msg.topic === \"dashboard/chambre/lampe\" ? 2 : 3;\n            sorties[sortie] = { payload: msg.payload, commandeManuelle: true };\n            return sorties;\n\n        case \"dashboard/chambre/sync\":\n            break;\n\n        default:\n            if (![\"presence\", \"absence\"].includes(msg.payload)) return null;\n    }\n}\n\nsorties[0] = {\n    topic: \"dashboard/chambre/etat\",\n    payload: { ...etat, occupation, pilotage }\n};\nreturn sorties;",
+        "outputs": 5,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "if (flow.get(\"modeMaison\") === undefined) {\n    flow.set(\"modeMaison\", \"presence\");\n}\nif (flow.get(\"modePilotage\") === undefined) {\n    flow.set(\"modePilotage\", \"automatique\");\n}",
+        "finalize": "",
+        "libs": [],
+        "x": 1900,
+        "y": 190,
+        "wires": [
+            [
+                "bfec4006fe41796d"
+            ],
+            [
+                "aab33d170aa93701"
+            ],
+            [
+                "d3e44417759cd813"
+            ],
+            [
+                "4db987c2fee4bb15"
+            ],
+            [
+                "1611159a9f4c8a61"
+            ]
+        ]
+    },
+    {
+        "id": "2347fd0a201b2363",
+        "type": "link in",
+        "z": "6316e690b302f20e",
+        "g": "9f9b325562f01795",
+        "name": "Commandes dashboard chambre",
+        "links": [
+            "d49cbb2cd128b313"
+        ],
+        "x": 1510,
+        "y": 190,
+        "wires": [
+            [
+                "2853ecf4b485a86c"
+            ]
+        ]
+    },
+    {
+        "id": "bfec4006fe41796d",
+        "type": "link out",
+        "z": "6316e690b302f20e",
+        "g": "9f9b325562f01795",
+        "name": "Etat chambre vers dashboard",
+        "mode": "link",
+        "links": [
+            "54816572e3ca24d6"
+        ],
+        "x": 2160,
+        "y": 190,
+        "wires": []
+    },
+    {
+        "id": "1242b27ba3391177",
+        "type": "link in",
+        "z": "6316e690b302f20e",
+        "g": "9f9b325562f01795",
+        "name": "Modes maison",
+        "links": [
+            "a8cee279b20c0312"
+        ],
+        "x": 1290,
+        "y": 85,
+        "wires": [
+            [
+                "dd93c1b162066c41"
+            ]
+        ]
+    },
+    {
+        "id": "dd93c1b162066c41",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "9f9b325562f01795",
+        "name": "Synchroniser modes maison",
+        "func": "if (msg.topic !== \"dashboard/salon/etat\" || !msg.payload) return null;\nconst sorties = [null, null];\nif ([\"presence\", \"absence\"].includes(msg.payload.occupation) && flow.get(\"modeMaison\") !== msg.payload.occupation) {\n    sorties[0] = {payload: msg.payload.occupation};\n}\nif ([\"automatique\", \"manuel\"].includes(msg.payload.pilotage) && flow.get(\"modePilotage\") !== msg.payload.pilotage) {\n    sorties[1] = {topic: \"dashboard/chambre/pilotage\", payload: msg.payload.pilotage};\n}\nreturn sorties;",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1510,
+        "y": 85,
+        "wires": [
+            [
+                "aab33d170aa93701"
+            ],
+            [
+                "2853ecf4b485a86c"
+            ]
+        ]
+    },
+    {
+        "id": "e4c852e1c9238773",
+        "type": "link out",
+        "z": "6316e690b302f20e",
+        "g": "2c9f8543261a88f6",
+        "name": "Demandes mode maison",
+        "mode": "link",
+        "links": [
+            "84dae1892094d7f8"
+        ],
+        "x": 720,
+        "y": 205,
+        "wires": []
+    },
+    {
+        "id": "4b58ddf77789852b",
+        "type": "inject",
+        "z": "6316e690b302f20e",
+        "g": "2c9f8543261a88f6",
+        "name": "Synchroniser au démarrage",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.5,
+        "topic": "dashboard/salon/sync",
+        "payload": "",
+        "payloadType": "str",
+        "x": 420,
+        "y": 225,
+        "wires": [
+            [
+                "e4c852e1c9238773"
+            ]
+        ]
+    },
+    {
+        "id": "6f58bdce4fb4d3bd",
+        "type": "inject",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Initialiser la chambre",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "payload": "",
+        "payloadType": "date",
+        "x": 1110,
+        "y": 1390,
+        "wires": [
+            [
+                "b932c44525a62e52"
+            ]
+        ]
+    },
+    {
+        "id": "b932c44525a62e52",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Initialiser les équipements chambre",
+        "query": "INSERT INTO equipements (id_equipement, piece, unite)\nVALUES\n    ('temperature_chambre', 'chambre', '°C'),\n    ('mouvement_chambre', 'chambre', NULL),\n    ('porte_chambre', 'chambre', NULL),\n    ('lampe_chambre', 'chambre', NULL),\n    ('ventilateur_chambre', 'chambre', NULL)\nON CONFLICT (id_equipement) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1390,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5c0a761afcc6cd2a",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "c3031cd252f70418",
+        "name": "Retour lampe",
+        "func": "if (msg.topic !== \"maison/chambre/eclairage/etat\") return null;\nconst valeur = msg.payload?.valeur;\nif (valeur !== \"ON\" && valeur !== \"OFF\") return null;\nmsg.payload = valeur;\nflow.set(\"etatLampeChambre\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 970,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8a6592b4c6c9bdfa",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "c3031cd252f70418",
+        "name": "Retour Ventilateur",
+        "func": "if (msg.topic !== \"maison/chambre/ventilateur/etat\") {\n    return null;\n}\nconst valeur = msg.payload?.valeur;\nif (valeur !== \"ON\" && valeur !== \"OFF\") return null;\nmsg.payload = valeur;\nflow.set(\"etatVentilateurChambre\", msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 875,
+        "y": 1030,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5734f2fe69ffe4e8",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Enregistrer alerte",
+        "query": "INSERT INTO alertes (id_message, id_equipement, piece, type_evenement, horodatage, message)\nVALUES ($1, $2, $3, $4, $5, $6)\nON CONFLICT (id_message) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1510,
+        "y": 1455,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d5b41fe8b19df915",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "d93a9d80c3da6e4c",
+        "name": "Préparer alerte SQL",
+        "func": "const source = /^maison\\/(salon|chambre)\\/(porte|mouvement)\\/etat$/.exec(msg.topic || \"\");\nif (!source || typeof msg.payload !== \"string\" || !msg.payload.trim() ||\n    typeof msg._msgid !== \"string\" || !msg._msgid) {\n    return null;\n}\n\nconst [, piece, capteur] = source;\nconst typeEvenement = capteur === \"porte\" ? \"ouverture_porte\" : \"mouvement\";\nmsg.params = [\n    msg._msgid,\n    capteur + \"_\" + piece,\n    piece,\n    typeEvenement,\n    new Date().toISOString(),\n    msg.payload\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1110,
+        "y": 1455,
+        "wires": [
+            [
+                "5734f2fe69ffe4e8"
+            ]
+        ]
+    },
+    {
+        "id": "a7728a2d82254cf0",
+        "type": "function",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Préparer état porte SQL",
+        "func": "const source = /^maison\\/(salon|chambre)\\/porte\\/etat$/.exec(msg.topic || '');\nconst { horodatage, valeur } = msg.payload || {};\nif (!source || msg.retain === true || (valeur !== 'ON' && valeur !== 'OFF') ||\n    typeof horodatage !== 'string' || !Number.isFinite(Date.parse(horodatage))) return null;\nmsg.params = ['porte_' + source[1], horodatage, valeur];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1670,
+        "y": 875,
+        "wires": [
+            [
+                "c0ef8666188f4a49"
+            ]
+        ]
+    },
+    {
+        "id": "c0ef8666188f4a49",
+        "type": "postgresql",
+        "z": "6316e690b302f20e",
+        "g": "90d1f2aa7802cf1a",
+        "name": "Enregistrer l’état de la porte",
+        "query": "INSERT INTO evenements_porte (id_capteur, horodatage, valeur)\nVALUES ($1, $2, $3)\nON CONFLICT (id_capteur, horodatage) DO NOTHING;",
+        "postgreSQLConfig": "d7b4cd3ecc5ecb61",
+        "split": false,
+        "rowsPerMsg": 1,
+        "outputs": 1,
+        "x": 1990,
+        "y": 875,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b77fae00233da6ed",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-postgresql": "0.16.2",
+            "@flowfuse/node-red-dashboard": "1.38.0"
+        }
+    }
+]

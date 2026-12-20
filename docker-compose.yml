@@ -1,51 +1,147 @@
-name: "smmarthome"
+name: "smarthome"
 services: #Containers
   broker:
     image: eclipse-mosquitto:2
     container_name: broker
-    command: mosquitto -c /mosquitto-no-auth.conf
-
-  capteur-temperature:
-    image: python:3.12-slim
-    container_name: capteur-temperature
+    command: mosquitto -c /mosquitto/config/mosquitto.conf
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
     volumes:
-      - ./capteur-temperature.py:/app/capteur-temperature.py
+      - ./config:/mosquitto/config:ro
+
+  capteur-temperature-salon:
+    image: python:3.12-slim
+    container_name: capteur-temperature-salon
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Salon/capteurs/capteur-temperature.py:/app/capteur-temperature.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-temperature.py"
 
-  capteur-mouvement:
+  detecteur-mouvement-salon:
     image: python:3.12-slim
-    container_name: capteur-mouvement
+    container_name: detecteur-mouvement-salon
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
     volumes:
-      - ./capteur-mouvement.py:/app/capteur-mouvement.py
+      - ./Salon/capteurs/capteur-mouvement.py:/app/capteur-mouvement.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-mouvement.py"
 
-  capteur-eclairage:
+  lampe-salon:
     image: python:3.12-slim
-    container_name: capteur-eclairage
+    container_name: lampe-salon
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
     volumes:
-      - ./capteur-eclairage.py:/app/capteur-eclairage.py
+      - ./Salon/actionneurs/capteur-eclairage.py:/app/capteur-eclairage.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-eclairage.py"
 
-  capteur-porte:
+  capteur-ouverture-porte-salon:
     image: python:3.12-slim
-    container_name: capteur-porte
+    container_name: capteur-ouverture-porte-salon
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
     volumes:
-      - ./capteur-porte.py:/app/capteur-porte.py
+      - ./Salon/capteurs/capteur-porte.py:/app/capteur-porte.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-porte.py"
+
+  capteur-temperature-chambre:
+    image: python:3.12-slim
+    container_name: capteur-temperature-chambre
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Chambre/capteurs/capteur-temperature.py:/app/capteur-temperature.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
+    command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-temperature.py"
+    depends_on:
+      - broker
+
+  detecteur-mouvement-chambre:
+    image: python:3.12-slim
+    container_name: detecteur-mouvement-chambre
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Chambre/capteurs/capteur-mouvement.py:/app/capteur-mouvement.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
+    command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-mouvement.py"
+    depends_on:
+      - broker
+
+  capteur-ouverture-porte-chambre:
+    image: python:3.12-slim
+    container_name: capteur-ouverture-porte-chambre
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Chambre/capteurs/capteur-porte.py:/app/capteur-porte.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
+    command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-porte.py"
+    depends_on:
+      - broker
+
+  lampe-chambre:
+    image: python:3.12-slim
+    container_name: lampe-chambre
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Chambre/actionneurs/capteur-eclairage.py:/app/capteur-eclairage.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
+    command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-eclairage.py"
+    depends_on:
+      - broker
+
+  ventilateur-chambre:
+    image: python:3.12-slim
+    container_name: ventilateur-chambre
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
+    volumes:
+      - ./Chambre/actionneurs/capteur-ventilateur.py:/app/capteur-ventilateur.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
+    command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-ventilateur.py"
+    depends_on:
+      - broker
 
   nodered:
     image: nodered/node-red
     container_name: nodered
+    environment:
+      NODE_RED_USERNAME: ${NODE_RED_USERNAME:?Definis NODE_RED_USERNAME dans .env}
+      NODE_RED_PASSWORD: ${NODE_RED_PASSWORD:?Definis NODE_RED_PASSWORD dans .env}
     ports: 
       - 127.0.0.1:1880:1880
     volumes: 
       - nodered_data:/data
+      - ./settings.js:/data/settings.js:ro
     
-  ventilateur:
+  ventilateur-salon:
     image: python:3.12-slim
+    container_name: ventilateur-salon
+    environment:
+      MQTT_USERNAME: ${MQTT_USERNAME}
+      MQTT_PASSWORD: ${MQTT_PASSWORD}
     volumes:
-      - ./capteur-ventilateur.py:/app/capteur-ventilateur.py
+      - ./Salon/actionneurs/capteur-ventilateur.py:/app/capteur-ventilateur.py
+      - ./config/tls/ca.crt:/app/ca.crt:ro
     command: sh -c "pip install -q paho-mqtt && python -u /app/capteur-ventilateur.py"
+
     depends_on:
       - broker
   postgres:
@@ -54,17 +150,16 @@ services: #Containers
       POSTGRES_DB: iot_db
       POSTGRES_USER: iot_user
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Definis POSTGRES_PASSWORD dans .env}
-  
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init-db.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+
   adminer:
     image: adminer
     ports:  
       - "127.0.0.1:8080:8080"
     
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
     
-   
-
 volumes:
   nodered_data:
   postgres_data:

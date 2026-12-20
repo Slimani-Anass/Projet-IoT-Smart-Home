@@ -1,48 +1,47 @@
+# Reçoit les commandes MQTT de la lampe et confirme son état.
 import json
 from datetime import datetime, timezone
+import os
 
 import paho.mqtt.client as mqtt
 
-# Préfixe commun aux topics MQTT de la lampe.
-BASE = "maison/salon/eclairage"
+BASE = "maison/chambre/eclairage"
 
-# La lampe simulée démarre éteinte.
+# La lampe démarre éteinte.
 lampe = {"etat": "OFF"}
 
 
+# Publie l’état de la lampe avec son identifiant et l’heure UTC.
 def publier_etat(client):
-    # Confirme en JSON l'état réellement appliqué par la lampe simulée.
     message = {
-        "id": "lampe_salon",
+        "id": "lampe_chambre",
         "horodatage": datetime.now(timezone.utc).isoformat(),
         "valeur": lampe["etat"],
     }
     client.publish(f"{BASE}/etat", json.dumps(message), qos=1, retain=True)
 
 
+# À la connexion, s’abonne aux commandes et envoie le statut et l’état de la lampe.
 def on_connect(client, userdata, flags, reason_code, properties):
-    # Paho appelle cette fonction quand Mosquitto répond à la connexion.
-    # Le code 0 indique que la connexion a réussi.
     if reason_code == 0:
-        # La lampe s'abonne au topic sur lequel Node-RED envoie ses commandes.
         client.subscribe(f"{BASE}/commande", qos=1)
 
-        # Mosquitto conserve le dernier statut pour les futurs abonnés.
         client.publish(f"{BASE}/statut", "online", retain=True)
         publier_etat(client)
 
 
 def on_message(client, userdata, message):
-    # Node-RED envoie un objet JSON, pas le texte brut ON/OFF.
+    # Lit la commande au format JSON.
     try:
         commande = json.loads(message.payload)
     except (ValueError, UnicodeDecodeError):
         print("Commande ignorée : JSON invalide")
         return
 
+    # Vérifie l’identifiant, l’horodatage et la valeur ON ou OFF.
     if (
         not isinstance(commande, dict)
-        or commande.get("id") != "lampe_salon"
+        or commande.get("id") != "lampe_chambre"
         or not isinstance(commande.get("horodatage"), str)
         or not commande["horodatage"].strip()
         or commande.get("valeur") not in ("ON", "OFF")
@@ -50,23 +49,21 @@ def on_message(client, userdata, message):
         print("Commande ignorée : id, horodatage et valeur ON/OFF attendus")
         return
 
-    # La décision et le filtrage restent dans Node-RED.
+    # Applique la commande et renvoie l’état au tableau de bord.
     lampe["etat"] = commande["valeur"]
     publier_etat(client)
     print(f"Commande JSON reçue : {json.dumps(commande)}. Lampe : {lampe['etat']}")
 
 
-# Crée le client MQTT et enregistre les fonctions à appeler.
 client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2)
 client.on_connect = on_connect
 client.on_message = on_message
 
-# Si la lampe perd sa connexion de façon inattendue,
-# Mosquitto publie « offline » à sa place.
+# En cas de coupure, le broker publie le statut offline.
 client.will_set(f"{BASE}/statut", "offline", retain=True)
 
-# « broker » est le nom du service Mosquitto dans Docker Compose.
-client.connect("broker", 1883)
-
-# Garde le programme actif pour recevoir les commandes en continu.
+# Connexion au broker avec les identifiants du projet et le certificat TLS.
+client.username_pw_set(os.environ["MQTT_USERNAME"], os.environ["MQTT_PASSWORD"])
+client.tls_set(ca_certs="/app/ca.crt")
+client.connect("broker", 8883, 60)
 client.loop_forever()

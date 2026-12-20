@@ -1,5 +1,6 @@
 # Sauvegardes
 backups/
+*.bkp
 
 # Secrets
 .env
@@ -7,16 +8,24 @@ backups/
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*_cred.json
+.config.runtime.json
 
 # Configuration privée MQTT
 config/passwd
 config/passwordfile
-config/*.key
+config/tls/
+tls-private/
+*.csr
+*.srl
 
 # Python
 __pycache__/
 *.pyc
 .venv/
+node_modules/
 
 # Archives
 *.tgz
