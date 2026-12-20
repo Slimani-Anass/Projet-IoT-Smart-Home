@@ -68,6 +68,8 @@ Les valeurs proposées pour la démonstration locale sont les suivantes.
 ```dotenv
 MQTT_USERNAME=iot_mqtt
 MQTT_PASSWORD=mqtt_demo_2026
+POSTGRES_DB=iot_db
+POSTGRES_USER=iot_user
 POSTGRES_PASSWORD=postgres_demo_2026
 NODE_RED_USERNAME=admin
 NODE_RED_PASSWORD=admin
@@ -129,6 +131,8 @@ Le script `init-db.sql` est exécuté automatiquement par PostgreSQL lorsque son
 
 Vérifier que PostgreSQL accepte les connexions avant de poursuivre. Répéter la première commande si la base est encore en cours de démarrage.
 
+Les commandes utilisent l'utilisateur `iot_user` et la base `iot_db` de l'exemple. Si `POSTGRES_USER` ou `POSTGRES_DB` ont été personnalisés dans `.env`, utiliser ces valeurs.
+
 ```powershell
 docker compose exec -T postgres pg_isready -h postgres -U iot_user -d iot_db
 docker compose exec -T postgres psql -X -U iot_user -d iot_db -c '\dt public.*'
@@ -166,8 +170,8 @@ docker compose restart nodered
    |---|---|
    | Serveur | `postgres` |
    | Port | `5432` |
-   | Base de données | `iot_db` |
-   | Utilisateur | `iot_user` |
+   | Base de données | `POSTGRES_DB` de `.env` (`iot_db` dans l'exemple) |
+   | Utilisateur | `POSTGRES_USER` de `.env` (`iot_user` dans l'exemple) |
    | Mot de passe | `POSTGRES_PASSWORD` de `.env` |
 
    Cette connexion est partagée par les nœuds PostgreSQL des deux pièces.
@@ -189,7 +193,7 @@ Les dix simulateurs démarrent une fois leurs dépendances installées. Vérifie
 |---|---|---|
 | Smart Home | [http://127.0.0.1:1880/dashboard/smarthome](http://127.0.0.1:1880/dashboard/smarthome) | `admin/admin` dans l’exemple |
 | Éditeur Node-RED | [http://127.0.0.1:1880/](http://127.0.0.1:1880/) | Même compte que Smart Home |
-| Adminer | [http://127.0.0.1:8080/](http://127.0.0.1:8080/) | Serveur `postgres`, système PostgreSQL, utilisateur `iot_user`, base `iot_db`, mot de passe de `.env` |
+| Adminer | [http://127.0.0.1:8080/](http://127.0.0.1:8080/) | Système PostgreSQL, serveur `postgres`, utilisateur `POSTGRES_USER`, mot de passe `POSTGRES_PASSWORD`, base `POSTGRES_DB` de `.env` |
 
 Après la première installation, les flux, modules et données sont conservés par Docker. Pour démarrer une installation déjà configurée, lancer les services principaux, attendre que le broker et PostgreSQL soient prêts, puis lancer les objets.
 
@@ -308,7 +312,7 @@ Les deux requêtes HTTP sans identifiants doivent renvoyer `401`.
 |---|---|
 | Un service ne démarre pas | Exécuter `docker compose ps -a` puis `docker compose logs --tail 30 NOM_DU_SERVICE`. |
 | Nœuds MQTT déconnectés | Vérifier le serveur `broker:8883`, TLS, les identifiants MQTT, `config/passwd` et le certificat CA chargé dans Node-RED. |
-| Erreur de connexion PostgreSQL | Vérifier la connexion **PostgreSQL Smart Home**, le mot de passe et la disponibilité de la base `iot_db`. |
+| Erreur de connexion PostgreSQL | Vérifier la connexion **PostgreSQL Smart Home**, le mot de passe et la disponibilité de la base `POSTGRES_DB` de `.env`. |
 | Tableau de bord introuvable | Vérifier les modules Node-RED, l’import et le déploiement des flux, puis ouvrir `/dashboard/smarthome`. |
 | Capteur Offline | Vérifier son conteneur et ses journaux, puis le redémarrer si nécessaire. |
 
